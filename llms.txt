@@ -4,7 +4,7 @@
 
 - 官网: https://minitavern.github.io/ultra_website/
 - 文档: https://minitavern.github.io/ultra_guides/
-- 联系: minitavern@gmail.com
+- 联系: minitavern.support@gmail.com
 
 ## 产品要点
 
