@@ -127,8 +127,80 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="/ultra_website/assets/index-ZnDKty1h.js"></script>
-    <link rel="stylesheet" crossorigin href="/ultra_website/assets/index-A0e7e1nT.css">
+<script type="application/ld+json" id="faq-ld">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How is Ultra different from MiniTavern?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ultra is the clean edition. There are no ads and no extra usage limits. Buy it once and keep it. It is more open than the basic app, and new features land on Ultra first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Ultra for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A general terminal for the AI era. Connect any large model. Every idea starts with you. You no longer wrestle with adapting to each model — you stay with your own AI work, and any spark can take shape quickly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What can Ultra do today?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI character creation, AI fiction, image understanding, voice input, and image generation are already available. Video creation, music creation, and multi-character chat are next."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my data kept private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ultra is a private creative tool on your own device. The model API keys you add stay on the phone. Chats are stored only on this device. You can back them up; once deleted, they cannot be recovered. We do not keep your creative work."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why release Ultra if a basic version already exists?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The basic app is for people new to SillyTavern. It includes models so roleplay can start quickly, which means its abilities stay within community rules. Ultra is the deeply customizable mobile client for experienced SillyTavern players. You choose the API key and the character cards. What the model writes is yours, not ours, so more of the toolkit can stay open."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I import character cards I already have?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. PNG and JSON follow mainstream character card v2 and v3. Lorebooks, regex, and SillyTavern presets can come along, so an existing story can continue."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need my own API key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Ultra does not bundle model access. Connect GPT, Claude, or OpenRouter, or use Ollama and LM Studio on your local network. Keys are stored only in your phone’s secure storage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is MiniTavern different from SillyTavern?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MiniTavern is SillyTavern for your phone. Character cards, lorebooks, regex, and presets come with you. The desktop app means setting up your own environment; MiniTavern installs from the store, and the same depth of roleplay is there without that setup."
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="/ultra_website/assets/index-tS-OSPl-.js"></script>
+    <link rel="stylesheet" crossorigin href="/ultra_website/assets/index-_y2Nx-DA.css">
   </head>
   <body>
     <div class="bg-glow" aria-hidden="true"></div>
@@ -137,9 +209,12 @@
     <header class="topbar" id="topbar">
       <a class="brand" href="#top">
         <img class="brand-logo" src="/ultra_website/app-logo.png" width="36" height="36" alt="MiniTavern" />
-        <span class="brand-text">
-          <span class="brand-en" data-i18n="brandName">MiniTavern</span>
-          <span class="brand-zh" data-i18n="brandSub">超迷你酒馆</span>
+        <span class="brand-lockup">
+          <span class="brand-text is-mark">
+            <span class="brand-en" data-i18n="brandName">MiniTavern</span>
+            <span class="brand-zh" data-i18n="brandSub">Ultra</span>
+          </span>
+          <span class="brand-tagline" data-i18n="heroTagline">调教只属于你的女仆</span>
         </span>
       </a>
 
@@ -172,64 +247,6 @@
       </nav>
 
       <div class="topbar-end">
-        <div class="lang">
-          <button
-            class="lang-btn"
-            type="button"
-            aria-haspopup="listbox"
-            aria-expanded="false"
-            data-i18n-aria="langAria"
-            aria-label="选择语言"
-          >
-            <svg class="lang-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6" />
-              <path
-                d="M3.5 12h17M12 3.5c2.5 2.7 3.8 5.6 3.8 8.5S14.5 17.8 12 20.5C9.5 17.8 8.2 14.9 8.2 12S9.5 6.2 12 3.5z"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-              />
-            </svg>
-            <span class="lang-current">简体中文</span>
-          </button>
-          <ul class="lang-menu" role="listbox" hidden>
-            <li role="presentation">
-              <a href="/ultra_website/" hreflang="zh-CN" lang="zh-CN" role="option" data-lang="zh-CN"
-                >简体中文</a
-              >
-            </li>
-            <li role="presentation">
-              <a
-                href="/ultra_website/zh-TW/"
-                hreflang="zh-TW"
-                lang="zh-TW"
-                role="option"
-                data-lang="zh-TW"
-                >繁體中文</a
-              >
-            </li>
-            <li role="presentation">
-              <a href="/ultra_website/en/" hreflang="en" lang="en" role="option" data-lang="en"
-                >English</a
-              >
-            </li>
-            <li role="presentation">
-              <a href="/ultra_website/de/" hreflang="de" lang="de" role="option" data-lang="de"
-                >Deutsch</a
-              >
-            </li>
-            <li role="presentation">
-              <a href="/ultra_website/ja/" hreflang="ja" lang="ja" role="option" data-lang="ja"
-                >日本語</a
-              >
-            </li>
-            <li role="presentation">
-              <a href="/ultra_website/ko/" hreflang="ko" lang="ko" role="option" data-lang="ko"
-                >한국어</a
-              >
-            </li>
-          </ul>
-        </div>
         <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
           <span></span><span></span>
         </button>
@@ -424,7 +441,7 @@
 
       <section class="get-app" id="get-app">
         <div class="get-app-inner">
-          <p class="get-app-eyebrow" data-i18n="brandSub">超迷你酒馆</p>
+          <p class="get-app-eyebrow" data-i18n="brandSub">Ultra</p>
           <h2 data-i18n="getAppTitle">获取 MiniTavern Ultra</h2>
           <p class="get-app-lede" data-i18n="getAppBody">
             前往 App Store 或 Google Play 下载。一句话建卡，或导入 v2 / v3 角色卡，开始你们的故事。
@@ -508,7 +525,7 @@
       <section class="section features" id="features">
         <div class="section-head features-head">
           <h2 data-i18n="featuresTitle">这些，都可以拿来用</h2>
-          <p data-i18n="featuresLede">建卡、接模型、稳住长线、把数据和剧情带走。密钥和聊天优先留在本机。</p>
+          <p data-i18n="featuresLede">建卡、接模型、稳住长线、把数据和剧情带走。密钥只留在本机。聊天记录只保存在本机，你可以定期备份，删除后无法找回。我们不保存你的创作数据。</p>
         </div>
         <div class="feature-grid">
           <article class="feature-item">
@@ -517,7 +534,7 @@
           </article>
           <article class="feature-item">
             <h3 data-i18n="feature2Title">GPT、Claude、OpenRouter 或本地模型</h3>
-            <p data-i18n="feature2Body">自备密钥直连主流平台，也能接同一局域网的 Ollama、LM Studio。密钥放在本机安全存储，聊天优先留在手机里。</p>
+            <p data-i18n="feature2Body">自备密钥直连主流平台，也能接同一局域网的 Ollama、LM Studio。密钥放在本机安全存储，聊天记录只保存在本机。</p>
           </article>
           <article class="feature-item">
             <h3 data-i18n="feature3Title">世界书，创建或导入</h3>
@@ -549,15 +566,58 @@
           </article>
         </div>
       </section>
+<section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="section-head faq-head">
+        <h2 id="faq-title" data-i18n="faqTitle">Questions</h2>
+        <p data-i18n="faqLede">How Ultra differs from the basic app, what it can do, and where your data stays.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary><h3 data-i18n="faq1Q">How is Ultra different from MiniTavern?</h3></summary>
+          <p data-i18n="faq1A">Ultra is the clean edition. There are no ads and no extra usage limits. Buy it once and keep it. It is more open than the basic app, and new features land on Ultra first.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3 data-i18n="faq2Q">What is Ultra for?</h3></summary>
+          <p data-i18n="faq2A">A general terminal for the AI era. Connect any large model. Every idea starts with you. You no longer wrestle with adapting to each model — you stay with your own AI work, and any spark can take shape quickly.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3 data-i18n="faq3Q">What can Ultra do today?</h3></summary>
+          <p data-i18n="faq3A">AI character creation, AI fiction, image understanding, voice input, and image generation are already available. Video creation, music creation, and multi-character chat are next.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3 data-i18n="faq4Q">Is my data kept private?</h3></summary>
+          <p data-i18n="faq4A">Ultra is a private creative tool on your own device. The model API keys you add stay on the phone. Chats are stored only on this device. You can back them up; once deleted, they cannot be recovered. We do not keep your creative work.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3 data-i18n="faq5Q">Why release Ultra if a basic version already exists?</h3></summary>
+          <p data-i18n="faq5A">The basic app is for people new to SillyTavern. It includes models so roleplay can start quickly, which means its abilities stay within community rules. Ultra is the deeply customizable mobile client for experienced SillyTavern players. You choose the API key and the character cards. What the model writes is yours, not ours, so more of the toolkit can stay open.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3 data-i18n="faq6Q">Can I import character cards I already have?</h3></summary>
+          <p data-i18n="faq6A">Yes. PNG and JSON follow mainstream character card v2 and v3. Lorebooks, regex, and SillyTavern presets can come along, so an existing story can continue.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3 data-i18n="faq7Q">Do I need my own API key?</h3></summary>
+          <p data-i18n="faq7A">Yes. Ultra does not bundle model access. Connect GPT, Claude, or OpenRouter, or use Ollama and LM Studio on your local network. Keys are stored only in your phone’s secure storage.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3 data-i18n="faq8Q">How is MiniTavern different from SillyTavern?</h3></summary>
+          <p data-i18n="faq8A">MiniTavern is SillyTavern for your phone. Character cards, lorebooks, regex, and presets come with you. The desktop app means setting up your own environment; MiniTavern installs from the store, and the same depth of roleplay is there without that setup.</p>
+        </details>
+      </div>
+    </section>
     </main>
 
     <footer class="footer">
       <div class="footer-inner">
         <div class="footer-brand">
           <img class="footer-logo" src="/ultra_website/app-logo.png" width="28" height="28" alt="" />
-          <div class="footer-brand-text">
-            <span class="brand-en" data-i18n="brandName">MiniTavern</span>
-            <span data-i18n="brandSub">超迷你酒馆</span>
+          <div class="footer-brand-lockup">
+            <div class="footer-brand-text is-mark">
+              <span class="brand-en" data-i18n="brandName">MiniTavern</span>
+              <span data-i18n="brandSub">Ultra</span>
+            </div>
+            <p class="footer-tagline" data-i18n="footerTagline">推开门，今晚你想遇见谁？</p>
           </div>
         </div>
         <nav class="footer-links" aria-label="footer">
@@ -583,22 +643,52 @@
             rel="noopener"
             >帮助中心</a
           >
-          <a
-            data-i18n="footerLocal"
-            data-link="local"
-            href="https://minitavern.github.io/ultra_guides/local/"
-            rel="noopener"
-            >本地模型</a
-          >
         </nav>
-        <nav class="footer-langs" aria-label="Languages">
-          <a href="/ultra_website/" hreflang="zh-CN" lang="zh-CN">简体中文</a>
-          <a href="/ultra_website/zh-TW/" hreflang="zh-TW" lang="zh-TW">繁體中文</a>
-          <a href="/ultra_website/en/" hreflang="en" lang="en">English</a>
-          <a href="/ultra_website/de/" hreflang="de" lang="de">Deutsch</a>
-          <a href="/ultra_website/ja/" hreflang="ja" lang="ja">日本語</a>
-          <a href="/ultra_website/ko/" hreflang="ko" lang="ko">한국어</a>
-        </nav>
+        <div class="footer-bar">
+          <nav class="footer-social" aria-label="community">
+            <a
+              data-store="ios"
+              href="https://apps.apple.com/us/app/minitavern-ultra/id6777945004"
+              target="_blank"
+              rel="noopener"
+              >App Store</a
+            >
+            <span class="footer-social-sep" aria-hidden="true">·</span>
+            <a
+              data-store="android"
+              href="https://play.google.com/store/apps/details?id=com.kongyou.tavern.app"
+              target="_blank"
+              rel="noopener"
+              >Google Play</a
+            >
+            <span class="footer-social-sep" aria-hidden="true">·</span>
+            <a
+              data-i18n="footerBlog"
+              data-link="blog"
+              href="https://blog.mini-tavern.com/zh/blog"
+              target="_blank"
+              rel="noopener"
+              >博客</a
+            >
+            <span class="footer-social-sep" aria-hidden="true">·</span>
+            <a
+              data-i18n="footerDiscord"
+              href="https://discord.gg/PyyBWnRuq4"
+              target="_blank"
+              rel="noopener"
+              >Discord</a
+            >
+          </nav>
+          <nav class="footer-langs" aria-label="Languages">
+            <a href="/ultra_website/" hreflang="zh-CN" lang="zh-CN">简体中文</a>
+            <a href="/ultra_website/zh-TW/" hreflang="zh-TW" lang="zh-TW">繁體中文</a>
+            <a href="/ultra_website/en/" hreflang="en" lang="en">English</a>
+            <a href="/ultra_website/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/ultra_website/ja/" hreflang="ja" lang="ja">日本語</a>
+            <a href="/ultra_website/ko/" hreflang="ko" lang="ko">한국어</a>
+          </nav>
+        </div>
+        <p class="footer-copy">© 2026 MiniTavern · XINGYUNNETWORK.LTD · All rights reserved.</p>
       </div>
     </footer>
 

@@ -1,6 +1,6 @@
 # MiniTavern Ultra
 
-> MiniTavern Ultra（超迷你酒馆）是面向 AI 角色扮演的移动客户端。
+> MiniTavern Ultra 是面向 AI 角色扮演的移动客户端。
 
 - 官网: https://minitavern.github.io/ultra_website/
 - 文档: https://minitavern.github.io/ultra_guides/
@@ -25,3 +25,40 @@
 
 - App Store: https://apps.apple.com/us/app/minitavern-ultra/id6777945004
 - Google Play: https://play.google.com/store/apps/details?id=com.kongyou.tavern.app
+
+## 常见问题
+
+页面同文：https://minitavern.github.io/ultra_website/#faq
+繁体、英文、德文、日文、韩文分别在 /zh-TW/、/en/、/de/、/ja/、/ko/ 的同一区块。
+
+### Ultra 和普通 MiniTavern 有什么区别？
+
+Ultra 是纯净版。没有广告，也没有额外的使用限制，一次购买即可终身使用。功能比基础版更多、更开放，新功能也会先在 Ultra 更新。
+
+### Ultra 的目标是什么？
+
+做 AI 时代的通用终端。你可以连接所有大模型，一切灵感来自你。不必再为大模型适配烦恼，只专注自己的 AI 创作，让任何一个灵感闪光尽快实现。
+
+### Ultra 都有哪些功能？
+
+目前已经上线 AI 创建角色、AI 小说创作、AI 识图、语音输入和 AI 生图。之后会加入 AI 视频创作、AI 音乐创作，以及 AI 多人互动聊天。
+
+### Ultra 的用户数据安全有保障吗？
+
+Ultra 是完全放在你自己设备上的私密创作工具。你配置的大模型 API Key 只保存在本机。聊天记录只保存在本机，你可以定期备份，删除后无法找回。我们不保存你的创作数据。
+
+### 既然有基础版，为什么还要推出 Ultra？
+
+基础版主要给还没有 SillyTavern 使用经验的人。它内置大模型，打开就能快速体验 AI 角色扮演，因此能力需要符合社区规则。Ultra 面向熟悉 SillyTavern 的玩家，是可以深度定制的移动端：API Key 和角色卡完全由你自己定义，生成的内容与我们无关，也因此可以开放更多能力。
+
+### 可以导入已有的角色卡吗？
+
+可以。PNG 和 JSON 都支持主流角色卡 v2、v3。世界书、正则和 SillyTavern 预设也可以导入，接着已有的故事继续。
+
+### 必须自己准备 API Key 吗？
+
+是的。Ultra 不内置模型额度。你可以连接 GPT、Claude、OpenRouter，或同一局域网中的 Ollama、LM Studio。密钥只保存在你手机的安全存储里。
+
+### MiniTavern 和 SillyTavern 有什么区别？
+
+MiniTavern 是给手机用的 SillyTavern。角色卡、世界书、正则和预设都能直接带过来。电脑版要自己搭环境；这里从应用商店下载，打开就能在手机上做同样深度的角色扮演。
