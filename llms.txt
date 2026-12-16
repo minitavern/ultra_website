@@ -1,32 +1,26 @@
 # MiniTavern Ultra
 
-> MiniTavern Ultra（超迷你酒馆）是面向 AI 角色扮演的移动客户端。
+> MiniTavern Ultra（超迷你酒馆）是 iOS 和 Android 上的 AI 角色扮演客户端。用户接入自己的云端或本地 AI 模型，通过角色卡、文本、语音听写和图片创作故事。
 
-- 官网: https://minitavern.github.io/ultra_website/
-- 文档: https://minitavern.github.io/ultra_guides/
-- 联系: minitavern@gmail.com
+## 产品与常见问题
 
-## 产品要点
+- [MiniTavern Ultra 官网](https://minitavern.github.io/ultra_website/)
+- [English product FAQ](https://minitavern.github.io/ultra_website/en/#faq)
+- [模型与 API Key](https://minitavern.github.io/ultra_website/#faq-models)：连接 GPT、Claude、OpenRouter 等在线服务，或接入设备能访问的 Ollama、LM Studio。
+- [SillyTavern 角色卡](https://minitavern.github.io/ultra_website/#faq-cards)：支持导入兼容的 v2 或 v3 PNG、JSON 卡片。
+- [语音和图片输入](https://minitavern.github.io/ultra_website/#faq-input)：听写生成可编辑草稿。图片理解需要视觉模型或专用识图模型。
+- [图片生成和回复](https://minitavern.github.io/ultra_website/#faq-images)：配置生图服务后，可以按剧情或提示词生成图片，或让角色用图片回复。
+- [数据和备份](https://minitavern.github.io/ultra_website/#faq-data)：聊天记录和 API Key 保存在设备上，使用云模型时会向配置的服务商发送请求内容。
+- [设备与语言](https://minitavern.github.io/ultra_website/#faq-devices)：App 支持 18 种界面语言，支持手机及平板和折叠屏分栏布局。
+- [内测状态](https://minitavern.github.io/ultra_website/#faq-beta)：视频生成、音乐创作和多人群聊正在内测。
 
-- 一句话创建角色卡：描述想要的人，生成名称、人设与开场白，预览后开聊
-- 导入主流角色卡 v2 / v3（PNG / JSON）
-- 模型：GPT、Claude、OpenRouter 等，或同一局域网的 Ollama、LM Studio。密钥放在本机安全存储
-- 世界书、正则：创建或导入
-- 提示词预设：自建或导入 SillyTavern 预设（采样仍在模型设置）
-- 语音听写：系统将语音转为可编辑的草稿，确认后手动发送
-- 图片输入：支持相册与拍照，需连接支持视觉的模型或配置专用识图模型
-- 图片生成：连接生图服务后，可按剧情或自定义提示词生成图片。角色也可在聊天里回复图片
-- 视频生成、音乐创作和多人群聊处于内测阶段
-- 1.1.0 更新角色档案室、对话手记和设置界面，支持平板与折叠屏宽窗格分栏
-- App 和官网均提供 18 种界面语言选项
-- 全量备份与单聊存档；每一聊可单独覆盖模型、预设、世界书、正则和生图
-- 平台：iOS（App Store）、Android（Google Play）
+## 下载与支持
 
-## 高频检索词
-
-酒馆, AI酒馆, 迷你酒馆, 超迷你酒馆, MiniTavern, Ai本地聊天, AI本地聊天, AI locale, Silly Tavern, SillyTavern, AI角色扮演, 角色卡, 本地大模型, Ollama, LM Studio, 世界书, 正则, BYOK, character card, AI roleplay
-
-## 下载
-
-- App Store: https://apps.apple.com/us/app/minitavern-ultra/id6777945004
-- Google Play: https://play.google.com/store/apps/details?id=com.kongyou.tavern.app
+- [App Store](https://apps.apple.com/us/app/minitavern-ultra/id6777945004)
+- [Google Play](https://play.google.com/store/apps/details?id=com.kongyou.tavern.app)
+- [用户手册](https://minitavern.github.io/ultra_guides/manual/)
+- [MiniTavern 博客](https://blog.mini-tavern.com/)
+- [MiniTavern 主站](https://mini-tavern.com/index.html)
+- [隐私政策](https://minitavern.github.io/ultra_privacy/)
+- [Contact Us](mailto:minitavern.support@gmail.com)
+- [Join Discord](https://discord.gg/PyyBWnRuq4)
