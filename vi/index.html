@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#17141d" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <title>MiniTavern Ultra · Nhập vai cùng AI</title>
+    <meta name="description" content="MiniTavern Ultra 1.1.0 đưa trải nghiệm nhập vai AI lên điện thoại, máy tính bảng và thiết bị gập, với nhập giọng nói, hình ảnh và 18 ngôn ngữ giao diện." />
+    <link rel="canonical" href="https://minitavern.github.io/ultra_website/vi/" />
+    <link rel="alternate" hreflang="en" href="https://minitavern.github.io/ultra_website/en/" />
+    <link rel="alternate" hreflang="ja" href="https://minitavern.github.io/ultra_website/ja/" />
+    <link rel="alternate" hreflang="ru" href="https://minitavern.github.io/ultra_website/ru/" />
+    <link rel="alternate" hreflang="es" href="https://minitavern.github.io/ultra_website/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://minitavern.github.io/ultra_website/pt-BR/" />
+    <link rel="alternate" hreflang="ko" href="https://minitavern.github.io/ultra_website/ko/" />
+    <link rel="alternate" hreflang="de" href="https://minitavern.github.io/ultra_website/de/" />
+    <link rel="alternate" hreflang="fr" href="https://minitavern.github.io/ultra_website/fr/" />
+    <link rel="alternate" hreflang="it" href="https://minitavern.github.io/ultra_website/it/" />
+    <link rel="alternate" hreflang="nl" href="https://minitavern.github.io/ultra_website/nl/" />
+    <link rel="alternate" hreflang="pl" href="https://minitavern.github.io/ultra_website/pl/" />
+    <link rel="alternate" hreflang="tr" href="https://minitavern.github.io/ultra_website/tr/" />
+    <link rel="alternate" hreflang="vi" href="https://minitavern.github.io/ultra_website/vi/" />
+    <link rel="alternate" hreflang="id" href="https://minitavern.github.io/ultra_website/id/" />
+    <link rel="alternate" hreflang="th" href="https://minitavern.github.io/ultra_website/th/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://minitavern.github.io/ultra_website/" />
+    <link rel="alternate" hreflang="zh-TW" href="https://minitavern.github.io/ultra_website/zh-TW/" />
+    <link rel="alternate" hreflang="zh-HK" href="https://minitavern.github.io/ultra_website/zh-HK/" />
+    <link rel="alternate" hreflang="x-default" href="https://minitavern.github.io/ultra_website/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MiniTavern Ultra" />
+    <meta property="og:url" content="https://minitavern.github.io/ultra_website/vi/" />
+    <meta property="og:title" content="MiniTavern Ultra · Nhập vai cùng AI" />
+    <meta property="og:description" content="MiniTavern Ultra 1.1.0 đưa trải nghiệm nhập vai AI lên điện thoại, máy tính bảng và thiết bị gập, với nhập giọng nói, hình ảnh và 18 ngôn ngữ giao diện." />
+    <meta property="og:image" content="https://minitavern.github.io/ultra_website/release/tavern.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://minitavern.github.io/ultra_website/release/tavern.webp" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"MiniTavern Ultra","url":"https://minitavern.github.io/ultra_website/vi/","description":"MiniTavern Ultra 1.1.0 đưa trải nghiệm nhập vai AI lên điện thoại, máy tính bảng và thiết bị gập, với nhập giọng nói, hình ảnh và 18 ngôn ngữ giao diện.","inLanguage":["vi"]},{"@type":"SoftwareApplication","name":"MiniTavern Ultra","applicationCategory":"EntertainmentApplication","operatingSystem":"iOS, Android","description":"MiniTavern Ultra 1.1.0 đưa trải nghiệm nhập vai AI lên điện thoại, máy tính bảng và thiết bị gập, với nhập giọng nói, hình ảnh và 18 ngôn ngữ giao diện.","inLanguage":["en","ja","ru","es","pt-BR","ko","de","fr","it","nl","pl","tr","vi","id","th","zh-CN","zh-TW","zh-HK"],"image":"https://minitavern.github.io/ultra_website/app-logo.png","downloadUrl":["https://apps.apple.com/us/app/minitavern-ultra/id6777945004","https://play.google.com/store/apps/details?id=com.kongyou.tavern.app"],"featureList":["Nhập bằng giọng nói","Nhập hình ảnh","Tạo hình ảnh","18 ngôn ngữ","Thiết bị","Nhập hoặc tạo nhân vật","Kết nối mô hình của bạn","Xây dựng thế giới cho truyện dài"]}]}</script>
+    <link rel="icon" type="image/png" href="/ultra_website/favicon.png" />
+    <link rel="apple-touch-icon" href="/ultra_website/app-logo.png" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5K5E93RDT0"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "G-5K5E93RDT0");
+    </script>
+    <script type="module" crossorigin src="/ultra_website/assets/index-CGleJRwL.js"></script>
+    <link rel="stylesheet" crossorigin href="/ultra_website/assets/index-BqmoW6WG.css">
+  </head>
+  <body id="top">
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M5 8h14M5 16h14"/></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+      <symbol id="icon-down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+      <symbol id="icon-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="13" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3"/></symbol>
+      <symbol id="icon-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m3.5 17 4-4 3 3 4-5 6 6"/></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></symbol>
+      <symbol id="icon-tablet" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M11 18h2"/></symbol>
+      <symbol id="icon-fold" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14"/></symbol>
+      <symbol id="icon-cards" viewBox="0 0 24 24"><rect x="8" y="4" width="12" height="16" rx="2"/><path d="M5 7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2m7-8h4m-2-2v4"/></symbol>
+      <symbol id="icon-model" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3m-6 14v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+      <symbol id="icon-world" viewBox="0 0 24 24"><path d="M12 6c-3-3-7-3-9-2v15c4-1 7-1 9 1 2-2 5-2 9-1V4c-2-1-6-1-9 2Zm0 0v14"/></symbol>
+      <symbol id="icon-archive" viewBox="0 0 24 24"><path d="M5 9v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/><rect x="3" y="4" width="18" height="5" rx="1"/></symbol>
+      <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+      <symbol id="icon-sparkles" viewBox="0 0 24 24"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></symbol>
+      <symbol id="icon-video" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z"/></symbol>
+      <symbol id="icon-music" viewBox="0 0 24 24"><path d="M10 17V5l10-2v12M10 9l10-2"/><ellipse cx="7" cy="17" rx="3" ry="2"/><ellipse cx="17" cy="15" rx="3" ry="2"/></symbol>
+      <symbol id="icon-group" viewBox="0 0 24 24"><path d="M7 19H3v-2a4 4 0 0 1 4-4m10 6h4v-2a4 4 0 0 0-4-4M6 10a2 2 0 0 1 0-4m12 4a2 2 0 0 0 0-4m-10 13v-2a4 4 0 0 1 8 0v2Z"/><circle cx="12" cy="8" r="3"/></symbol>
+      <symbol id="icon-looks" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 0-9 9h1a2 2 0 0 0 1.5-3.3 2 2 0 0 1 1.5-3.2h2.5A2.5 2.5 0 0 0 21 12Z"/><path d="M7.5 11h.01M10 7.5h.01m4.5 0h.01M17 10h.01" stroke-width="2.5"/></symbol>
+      <symbol id="icon-adjust" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h5m4 0h9"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></symbol>
+    </svg>
+    <a class="skip" href="#content" data-copy="skip">Đến nội dung</a>
+
+    <header class="mast" id="topbar">
+      <div class="mast-inner wrap">
+        <a class="brand" href="#top">
+          <img class="brand-logo" src="/ultra_website/app-logo.png" width="42" height="42" alt="" />
+          <span class="brand-wordmark">MiniTavern <strong>Ultra</strong></span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="MiniTavern">
+          <a href="#chat" data-copy="navInputs" data-nav="chat">Trò chuyện</a>
+          <a href="#devices" data-copy="navDevices" data-nav="devices">Thiết bị</a>
+          <a href="#features" data-copy="navFeatures" data-nav="features">Nhân vật và thế giới</a>
+          <a href="https://minitavern.github.io/ultra_guides/en/manual/" data-link="docs" data-copy="guide">Hướng dẫn</a>
+        </nav>
+        <div class="mast-actions">
+          <details class="language">
+            <summary aria-label="Chọn ngôn ngữ" aria-controls="language-menu">
+              <svg class="icon" aria-hidden="true"><use href="#icon-globe"/></svg>
+              <span >Tiếng Việt</span>
+              <svg class="icon chevron" aria-hidden="true"><use href="#icon-down"/></svg>
+            </summary>
+            <ul class="lang-menu" id="language-menu"><li><a href="/ultra_website/en/" lang="en" hreflang="en">English</a></li>
+<li><a href="/ultra_website/ja/" lang="ja" hreflang="ja">日本語</a></li>
+<li><a href="/ultra_website/ru/" lang="ru" hreflang="ru">Русский</a></li>
+<li><a href="/ultra_website/es/" lang="es" hreflang="es">Español</a></li>
+<li><a href="/ultra_website/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/ultra_website/ko/" lang="ko" hreflang="ko">한국어</a></li>
+<li><a href="/ultra_website/de/" lang="de" hreflang="de">Deutsch</a></li>
+<li><a href="/ultra_website/fr/" lang="fr" hreflang="fr">Français</a></li>
+<li><a href="/ultra_website/it/" lang="it" hreflang="it">Italiano</a></li>
+<li><a href="/ultra_website/nl/" lang="nl" hreflang="nl">Nederlands</a></li>
+<li><a href="/ultra_website/pl/" lang="pl" hreflang="pl">Polski</a></li>
+<li><a href="/ultra_website/tr/" lang="tr" hreflang="tr">Türkçe</a></li>
+<li><a href="/ultra_website/vi/" lang="vi" hreflang="vi" aria-current="page">Tiếng Việt</a></li>
+<li><a href="/ultra_website/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+<li><a href="/ultra_website/th/" lang="th" hreflang="th">ไทย</a></li>
+<li><a href="/ultra_website/" lang="zh-CN" hreflang="zh-CN">简体中文</a></li>
+<li><a href="/ultra_website/zh-TW/" lang="zh-TW" hreflang="zh-TW">繁體中文（臺灣）</a></li>
+<li><a href="/ultra_website/zh-HK/" lang="zh-HK" hreflang="zh-HK">繁體中文（香港）</a></li></ul>
+          </details>
+          <a class="mast-download" href="#get-app" data-copy="download" data-nav="download">Tải ứng dụng</a>
+          <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu điều hướng" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-grid wrap">
+          <div class="hero-copy">
+            <p class="release-label"><span></span> MiniTavern Ultra <b>1.1.0</b></p>
+            <h1 id="hero-heading">
+              <span data-copy="heroTitle">Gặp gỡ một nhân vật.</span>
+              <span data-copy="heroAccent">Cùng viết nên câu chuyện.</span>
+            </h1>
+            <p class="hero-lead" data-copy="heroLead">Bắt đầu bằng một thẻ nhân vật, kết nối mô hình AI của bạn và tiếp tục cảnh bằng chữ, giọng nói và hình ảnh.</p>
+            <div class="store-row">
+            <div class="store-wrap">
+              <a
+                class="store-btn"
+                data-store="ios"
+                href="https://apps.apple.com/us/app/minitavern-ultra/id6777945004"
+                rel="noopener"
+                target="_blank"
+              >
+                <svg class="store-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M16.7 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8-.6 0-1.6-.7-2.7-.7-1.4 0-2.7.8-3.4 2.1-1.5 2.5-.4 6.3 1 8.3.7 1 1.5 2.1 2.6 2 1-.04 1.4-.7 2.7-.7s1.6.7 2.7.7c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.02-.01-2.2-.8-2.2-3.3zM14.4 6.5c.6-.7 1-1.7.9-2.7-0.9.04-1.9.6-2.5 1.3-.6.6-1.1 1.7-.9 2.6 1 .1 1.9-.5 2.5-1.2z"
+                  />
+                </svg>
+                <span class="store-copy">
+                  <span class="store-name">App Store</span>
+                  <span class="store-sub">iPhone / iPad / Duo</span>
+                </span>
+              </a>
+              <div class="store-qr" hidden>
+                <img class="store-qr-img" alt="" width="168" height="168" />
+                <span data-copy="qr">Quét mã để tải</span>
+              </div>
+            </div>
+
+            <div class="store-wrap">
+              <a
+                class="store-btn"
+                data-store="android"
+                href="https://play.google.com/store/apps/details?id=com.kongyou.tavern.app"
+                rel="noopener"
+                target="_blank"
+              >
+                <svg class="store-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M3.6 20.5 13.2 12 3.6 3.5c-.4.3-.6.8-.6 1.4v14.2c0 .6.2 1.1.6 1.4zm11.1-7.1 2.2 1.3-9.5 5.5 7.3-6.8zm2.9-1.7 2.5 1.4c.7.4.7 1.4 0 1.8l-2.5 1.4-2.5-2.3 2.5-2.3zM7.4 3.8l9.5 5.5-2.2 1.3L7.4 3.8z"
+                  />
+                </svg>
+                <span class="store-copy">
+                  <span class="store-name">Google Play</span>
+                </span>
+              </a>
+              <div class="store-qr" hidden>
+                <img class="store-qr-img" alt="" width="168" height="168" />
+                <span data-copy="qr">Quét mã để tải</span>
+              </div>
+            </div>
+          </div>
+            <div class="hero-specs">
+              <a href="#chat"><svg class="icon" aria-hidden="true"><use href="#icon-mic"/></svg><span data-copy="voice">Nhập bằng giọng nói</span></a>
+              <a href="#chat"><svg class="icon" aria-hidden="true"><use href="#icon-image"/></svg><span data-copy="photo">Nhập hình ảnh</span></a>
+              <a href="#languages"><svg class="icon" aria-hidden="true"><use href="#icon-globe"/></svg><span data-copy="languageCount">18 ngôn ngữ</span></a>
+            </div>
+          </div>
+          <div class="hero-showcase">
+            <img class="hero-art" src="/ultra_website/release/photographer.webp" width="1440" height="959" alt="" fetchpriority="high" />
+            <div class="hero-device device-frame">
+              <img src="/ultra_website/release/vi/phone.webp" alt="Duyệt kho nhân vật và tìm theo tên hoặc thẻ." width="505" height="1100" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="landing-section wrap" id="chat" aria-labelledby="chat-heading">
+        <div class="section-intro">
+          <p class="section-label" data-copy="navInputs">Trò chuyện</p>
+          <h2 id="chat-heading" data-copy="inputTitle">Thêm giọng nói và hình ảnh cho câu chuyện.</h2>
+        </div>
+        <div class="input-grid">
+          <article class="input-card voice-card">
+            <div class="input-visual" aria-hidden="true">
+              <div class="voice-preview">
+                <div class="voice-row">
+                  <span class="voice-mic"><svg class="icon" aria-hidden="true"><use href="#icon-mic"/></svg></span>
+                  <div class="waveform"><i style="--level:12"></i><i style="--level:20"></i><i style="--level:15"></i><i style="--level:29"></i><i style="--level:41"></i><i style="--level:22"></i><i style="--level:15"></i><i style="--level:35"></i><i style="--level:53"></i><i style="--level:34"></i><i style="--level:17"></i><i style="--level:27"></i><i style="--level:42"></i><i style="--level:57"></i><i style="--level:39"></i><i style="--level:19"></i><i style="--level:29"></i><i style="--level:43"></i><i style="--level:28"></i><i style="--level:13"></i><i style="--level:23"></i><i style="--level:33"></i><i style="--level:19"></i><i style="--level:9"></i></div>
+                  <span class="voice-check"><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg></span>
+                </div>
+                <div class="voice-draft" data-copy="voiceSample">Chụp lại khoảnh khắc mưa vừa tạnh nhé.</div>
+              </div>
+            </div>
+            <div class="input-copy">
+              <h3 data-copy="voice">Nhập bằng giọng nói</h3>
+              <p data-copy="voiceBody">Chạm micrô rồi nói câu tiếp theo. Thiết bị chuyển lời nói thành bản nháp để bạn chỉnh sửa trước khi gửi.</p>
+            </div>
+          </article>
+          <article class="input-card photo-card">
+            <div class="input-visual" aria-hidden="true">
+              <div class="photo-preview">
+                <img src="/ultra_website/release/photographer.webp" width="1440" height="959" loading="lazy" alt="" />
+                <div class="photo-draft">
+                  <svg class="icon" aria-hidden="true"><use href="#icon-image"/></svg>
+                  <span data-copy="photoSample">Nhìn kìa, mưa vừa tạnh.</span>
+                </div>
+              </div>
+            </div>
+            <div class="input-copy">
+              <h3 data-copy="photo">Nhập hình ảnh</h3>
+              <p data-copy="photoBody">Chọn ảnh trong album hoặc chụp ngay. Nhân vật có thể hiểu ảnh nếu bạn kết nối mô hình hỗ trợ hình ảnh hoặc cấu hình mô hình nhận dạng ảnh.</p>
+            </div>
+          </article>
+          <article class="input-card generation-card">
+            <div class="input-visual" aria-hidden="true">
+              <div class="generated-preview">
+                <img src="/ultra_website/release/generated-scene.webp" width="600" height="900" loading="lazy" alt="" />
+                <span><svg class="icon" aria-hidden="true"><use href="#icon-sparkles"/></svg></span>
+              </div>
+            </div>
+            <div class="input-copy">
+              <h3 data-copy="imageGen">Tạo hình ảnh</h3>
+              <p data-copy="imageGenBody">Kết nối dịch vụ tạo ảnh để biến cảnh hiện tại hoặc prompt của bạn thành một hình ảnh. Nhân vật cũng có thể trả lời bằng ảnh trong đoạn chat.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="device-section" id="devices" aria-labelledby="devices-heading">
+        <div class="wrap">
+          <div class="section-intro">
+            <p class="section-label" data-copy="navDevices">Thiết bị</p>
+            <h2 id="devices-heading" data-copy="screenTitle">Câu chuyện mở rộng cùng màn hình.</h2>
+            <p data-copy="screenLead">Từ kho nhân vật trên điện thoại đến giao diện chia cột trên máy tính bảng và thiết bị gập, giao diện mới tự điều chỉnh theo không gian.</p>
+          </div>
+          <fieldset class="device-gallery">
+            <legend class="visually-hidden" data-copy="navDevices">Thiết bị</legend>
+            <input class="visually-hidden" id="view-phone" type="radio" name="device" value="phone" />
+            <input class="visually-hidden" id="view-tablet" type="radio" name="device" value="tablet" />
+            <input class="visually-hidden" id="view-fold" type="radio" name="device" value="fold" checked />
+            <div class="device-controls">
+              <label for="view-phone"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg><span data-copy="phone">Điện thoại</span></label>
+              <label for="view-tablet"><svg class="icon" aria-hidden="true"><use href="#icon-tablet"/></svg><span data-copy="tablet">Máy tính bảng</span></label>
+              <label for="view-fold"><svg class="icon" aria-hidden="true"><use href="#icon-fold"/></svg><span data-copy="fold">Thiết bị gập</span></label>
+            </div>
+            <div class="device-stage">
+              <div class="device-panel" data-panel="phone">
+                <div class="device-track" id="gallery-phone" tabindex="0" role="region" aria-label="Điện thoại">
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/vi/phone.webp" width="505" height="1100" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="phoneNote">Duyệt kho nhân vật và tìm theo tên hoặc thẻ.</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/vi/phone-chat.webp" width="455" height="989" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="shotGen">Nhân vật có thể trả lời bằng hình ảnh theo diễn biến của cảnh.</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/vi/phone-create.webp" width="455" height="989" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="shotCreate">Nhập thẻ nhân vật hoặc nhờ AI phác thảo nhân vật và đoạn mở đầu.</figcaption>
+                  </figure>
+                </div>
+                <button class="device-arrow" type="button" data-step="-1" aria-label="Ảnh xem trước trước đó" aria-controls="gallery-phone" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+                <output class="device-count" aria-live="polite" aria-atomic="true" hidden>
+                  <span></span><span class="visually-hidden"></span>
+                </output>
+                <button class="device-arrow" type="button" data-step="1" aria-label="Ảnh xem trước tiếp theo" aria-controls="gallery-phone" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+              </div>
+              <div class="device-panel" data-panel="tablet">
+                <div class="device-track" id="gallery-tablet" tabindex="0" role="region" aria-label="Máy tính bảng">
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/vi/tablet.webp" width="838" height="1100" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="tabletNote">Xem menu cài đặt ở một bên, chỉnh giao diện, cỡ chữ và tùy chọn ở bên kia.</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/vi/tablet-cards.webp" width="740" height="958" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="phoneNote">Duyệt kho nhân vật và tìm theo tên hoặc thẻ.</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/vi/tablet-chat.webp" width="740" height="958" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="shotGen">Nhân vật có thể trả lời bằng hình ảnh theo diễn biến của cảnh.</figcaption>
+                  </figure>
+                </div>
+                <button class="device-arrow" type="button" data-step="-1" aria-label="Ảnh xem trước trước đó" aria-controls="gallery-tablet" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+                <output class="device-count" aria-live="polite" aria-atomic="true" hidden>
+                  <span></span><span class="visually-hidden"></span>
+                </output>
+                <button class="device-arrow" type="button" data-step="1" aria-label="Ảnh xem trước tiếp theo" aria-controls="gallery-tablet" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+              </div>
+              <div class="device-panel" data-panel="fold">
+                <div class="device-track" id="gallery-fold" tabindex="0" role="region" aria-label="Thiết bị gập">
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/vi/fold.webp" width="1120" height="785" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="foldNote">Mở rộng màn hình để đọc hồ sơ nhân vật trong lúc trò chuyện.</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/vi/fold-cards.webp" width="960" height="684" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="phoneNote">Duyệt kho nhân vật và tìm theo tên hoặc thẻ.</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/vi/fold-threads.webp" width="960" height="684" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="shotThreads">Viết tiếp câu chuyện từ nhật ký trò chuyện.</figcaption>
+                  </figure>
+                </div>
+                <button class="device-arrow" type="button" data-step="-1" aria-label="Ảnh xem trước trước đó" aria-controls="gallery-fold" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+                <output class="device-count" aria-live="polite" aria-atomic="true" hidden>
+                  <span></span><span class="visually-hidden"></span>
+                </output>
+                <button class="device-arrow" type="button" data-step="1" aria-label="Ảnh xem trước tiếp theo" aria-controls="gallery-fold" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="landing-section wrap" id="features" aria-labelledby="features-heading">
+        <div class="section-intro">
+          <p class="section-label" data-copy="navFeatures">Nhân vật và thế giới</p>
+          <h2 id="features-heading" data-copy="featureTitle">Kể chuyện theo cách của bạn.</h2>
+        </div>
+        <div class="capability-grid">
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-cards"/></svg></span>
+            <h3 data-copy="cards">Nhập hoặc tạo nhân vật</h3>
+            <p data-copy="cardsBody">Nhập thẻ PNG hoặc JSON, dán liên kết hoặc đưa cho AI một câu để phác thảo nhân vật và cảnh mở đầu.</p>
+          </article>
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-model"/></svg></span>
+            <h3 data-copy="models">Kết nối mô hình của bạn</h3>
+            <p data-copy="modelsBody">Kết nối GPT, Claude, OpenRouter hoặc dùng Ollama và LM Studio do bạn tự chạy.</p>
+          </article>
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-world"/></svg></span>
+            <h3 data-copy="worlds">Xây dựng thế giới cho truyện dài</h3>
+            <p data-copy="worldsBody">Thêm địa điểm và mối quan hệ vào sách thế giới, rồi điều chỉnh cách kể bằng biểu thức chính quy và mẫu prompt.</p>
+          </article>
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-archive"/></svg></span>
+            <h3 data-copy="archive">Mang câu chuyện theo bạn</h3>
+            <p data-copy="archiveBody">Thẻ nhân vật và đoạn chat nằm trên thiết bị. Xuất một cuộc trò chuyện hoặc phục hồi bản sao lưu đầy đủ trên thiết bị khác.</p>
+          </article>
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-looks"/></svg></span>
+            <h3 data-copy="looks">Tùy chỉnh giao diện chat</h3>
+            <p data-copy="looksBody">Chọn hình nền cho từng cuộc trò chuyện và chuyển giữa chế độ thường, nhập vai và tiểu thuyết trực quan.</p>
+          </article>
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-adjust"/></svg></span>
+            <h3 data-copy="perChat">Cài đặt riêng mỗi cuộc trò chuyện</h3>
+            <p data-copy="perChatBody">Chọn mô hình, nhân dạng, sách thế giới và mẫu prompt cho từng cuộc trò chuyện. Một nhân vật có thể tham gia nhiều câu chuyện.</p>
+          </article>
+        </div>
+        <aside class="beta-features" aria-labelledby="beta-heading">
+          <h3 id="beta-heading" data-copy="beta">Đang thử nghiệm kín</h3>
+          <ul>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-video"/></svg><span data-copy="videoGen">Tạo video</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-music"/></svg><span data-copy="musicGen">Sáng tác nhạc</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-group"/></svg><span data-copy="groupChat">Trò chuyện nhóm</span></li>
+          </ul>
+        </aside>
+      </section>
+
+      
+
+      <section class="download-panel wrap" id="get-app" aria-labelledby="download-heading">
+        <div class="download-inner">
+          <img src="/ultra_website/release/tavern.webp" width="1440" height="617" loading="lazy" alt="" />
+          <div class="download-copy">
+            <h2 id="download-heading" data-copy="ctaTitle">Cảnh tiếp theo là của bạn.</h2>
+            <p data-copy="ctaBody">Bắt đầu trên iOS hoặc Android. Kết nối mô hình của bạn trước khi trò chuyện.</p>
+            <div class="store-row">
+            <div class="store-wrap">
+              <a
+                class="store-btn"
+                data-store="ios"
+                href="https://apps.apple.com/us/app/minitavern-ultra/id6777945004"
+                rel="noopener"
+                target="_blank"
+              >
+                <svg class="store-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M16.7 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8-.6 0-1.6-.7-2.7-.7-1.4 0-2.7.8-3.4 2.1-1.5 2.5-.4 6.3 1 8.3.7 1 1.5 2.1 2.6 2 1-.04 1.4-.7 2.7-.7s1.6.7 2.7.7c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.02-.01-2.2-.8-2.2-3.3zM14.4 6.5c.6-.7 1-1.7.9-2.7-0.9.04-1.9.6-2.5 1.3-.6.6-1.1 1.7-.9 2.6 1 .1 1.9-.5 2.5-1.2z"
+                  />
+                </svg>
+                <span class="store-copy">
+                  <span class="store-name">App Store</span>
+                  <span class="store-sub">iPhone / iPad / Duo</span>
+                </span>
+              </a>
+              <div class="store-qr" hidden>
+                <img class="store-qr-img" alt="" width="168" height="168" />
+                <span data-copy="qr">Quét mã để tải</span>
+              </div>
+            </div>
+
+            <div class="store-wrap">
+              <a
+                class="store-btn"
+                data-store="android"
+                href="https://play.google.com/store/apps/details?id=com.kongyou.tavern.app"
+                rel="noopener"
+                target="_blank"
+              >
+                <svg class="store-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M3.6 20.5 13.2 12 3.6 3.5c-.4.3-.6.8-.6 1.4v14.2c0 .6.2 1.1.6 1.4zm11.1-7.1 2.2 1.3-9.5 5.5 7.3-6.8zm2.9-1.7 2.5 1.4c.7.4.7 1.4 0 1.8l-2.5 1.4-2.5-2.3 2.5-2.3zM7.4 3.8l9.5 5.5-2.2 1.3L7.4 3.8z"
+                  />
+                </svg>
+                <span class="store-copy">
+                  <span class="store-name">Google Play</span>
+                </span>
+              </a>
+              <div class="store-qr" hidden>
+                <img class="store-qr-img" alt="" width="168" height="168" />
+                <span data-copy="qr">Quét mã để tải</span>
+              </div>
+            </div>
+          </div>
+            <a class="guide-link" href="https://minitavern.github.io/ultra_guides/en/manual/" data-link="docs"><span data-copy="guide">Hướng dẫn</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <a class="brand" href="#top">
+            <img class="brand-logo" src="/ultra_website/app-logo.png" width="42" height="42" alt="" />
+            <span class="brand-wordmark">MiniTavern <strong>Ultra</strong></span>
+          </a>
+          <nav class="site-footer-links" aria-label="MiniTavern">
+            <a href="https://minitavern.github.io/ultra_privacy/" data-link="privacy" data-copy="privacy">Chính sách quyền riêng tư</a>
+            <a href="https://minitavern.github.io/ultra_guides/en/terms" data-link="terms" data-copy="terms">Điều khoản dịch vụ</a>
+            <a href="mailto:minitavern@gmail.com" data-link="contact" data-copy="contact">Liên hệ</a>
+            <a href="https://minitavern.github.io/ultra_guides/en/free-cloud/" data-link="cloud" data-copy="cloud">Mô hình đám mây miễn phí</a>
+            <a href="https://minitavern.github.io/ultra_guides/local/" data-link="local" data-copy="local">Mô hình cục bộ</a>
+          </nav>
+        </div>
+        <nav class="footer-langs" id="languages" aria-label="Chọn ngôn ngữ">
+          <p data-copy="languageCount">18 ngôn ngữ</p>
+          <div><a href="/ultra_website/en/" lang="en" hreflang="en">English</a>
+<a href="/ultra_website/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/ultra_website/ru/" lang="ru" hreflang="ru">Русский</a>
+<a href="/ultra_website/es/" lang="es" hreflang="es">Español</a>
+<a href="/ultra_website/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+<a href="/ultra_website/ko/" lang="ko" hreflang="ko">한국어</a>
+<a href="/ultra_website/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/ultra_website/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/ultra_website/it/" lang="it" hreflang="it">Italiano</a>
+<a href="/ultra_website/nl/" lang="nl" hreflang="nl">Nederlands</a>
+<a href="/ultra_website/pl/" lang="pl" hreflang="pl">Polski</a>
+<a href="/ultra_website/tr/" lang="tr" hreflang="tr">Türkçe</a>
+<a href="/ultra_website/vi/" lang="vi" hreflang="vi" aria-current="page">Tiếng Việt</a>
+<a href="/ultra_website/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+<a href="/ultra_website/th/" lang="th" hreflang="th">ไทย</a>
+<a href="/ultra_website/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+<a href="/ultra_website/zh-TW/" lang="zh-TW" hreflang="zh-TW">繁體中文（臺灣）</a>
+<a href="/ultra_website/zh-HK/" lang="zh-HK" hreflang="zh-HK">繁體中文（香港）</a></div>
+        </nav>
+      </div>
+    </footer>
+
+  </body>
+</html>

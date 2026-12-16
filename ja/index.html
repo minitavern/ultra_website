@@ -1,267 +1,136 @@
 <!doctype html>
 <html lang="ja">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="スマホのAIロールプレイ。一文でキャラカード、または v2 / v3 を取り込み。GPT、Claude、OpenRouter、ローカルモデル。鍵は端末に。ワールドブック、正規表現、プリセット、画像認識と画像返信。バックアップとチャットアーカイブも。"
-    />
-    <meta
-      name="keywords"
-      content="酒場,AI酒場,MiniTavern,AI相棒,AI友達,AIローカルチャット,Silly Tavern,SillyTavern,スマホでSilly Tavern,Silly Tavernスマホ版,Silly Tavern Android,Silly Tavern iOS,AIロールプレイ,キャラクターカード,キャラカードv2,キャラカードv3,AIチャット,スマホAI,オフラインAI,AIストーリー,ローカルLLM,Ollama,LM Studio,ワールドブック,正規表現,プリセット,GPT,Claude,OpenRouter,BYOK"
-    />
-    <meta name="author" content="MiniTavern" />
+    <meta name="theme-color" content="#17141d" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
-    <meta name="theme-color" content="#0c0614" />
-    <!-- Google Analytics (GA4) -->
+    <title>MiniTavern Ultra · AIロールプレイ</title>
+    <meta name="description" content="MiniTavern Ultra 1.1.0。音声入力、画像入力、18の表示言語に対応。スマホ、タブレット、折りたたみ端末でAIロールプレイを楽しめます。" />
+    <link rel="canonical" href="https://minitavern.github.io/ultra_website/ja/" />
+    <link rel="alternate" hreflang="en" href="https://minitavern.github.io/ultra_website/en/" />
+    <link rel="alternate" hreflang="ja" href="https://minitavern.github.io/ultra_website/ja/" />
+    <link rel="alternate" hreflang="ru" href="https://minitavern.github.io/ultra_website/ru/" />
+    <link rel="alternate" hreflang="es" href="https://minitavern.github.io/ultra_website/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://minitavern.github.io/ultra_website/pt-BR/" />
+    <link rel="alternate" hreflang="ko" href="https://minitavern.github.io/ultra_website/ko/" />
+    <link rel="alternate" hreflang="de" href="https://minitavern.github.io/ultra_website/de/" />
+    <link rel="alternate" hreflang="fr" href="https://minitavern.github.io/ultra_website/fr/" />
+    <link rel="alternate" hreflang="it" href="https://minitavern.github.io/ultra_website/it/" />
+    <link rel="alternate" hreflang="nl" href="https://minitavern.github.io/ultra_website/nl/" />
+    <link rel="alternate" hreflang="pl" href="https://minitavern.github.io/ultra_website/pl/" />
+    <link rel="alternate" hreflang="tr" href="https://minitavern.github.io/ultra_website/tr/" />
+    <link rel="alternate" hreflang="vi" href="https://minitavern.github.io/ultra_website/vi/" />
+    <link rel="alternate" hreflang="id" href="https://minitavern.github.io/ultra_website/id/" />
+    <link rel="alternate" hreflang="th" href="https://minitavern.github.io/ultra_website/th/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://minitavern.github.io/ultra_website/" />
+    <link rel="alternate" hreflang="zh-TW" href="https://minitavern.github.io/ultra_website/zh-TW/" />
+    <link rel="alternate" hreflang="zh-HK" href="https://minitavern.github.io/ultra_website/zh-HK/" />
+    <link rel="alternate" hreflang="x-default" href="https://minitavern.github.io/ultra_website/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MiniTavern Ultra" />
+    <meta property="og:url" content="https://minitavern.github.io/ultra_website/ja/" />
+    <meta property="og:title" content="MiniTavern Ultra · AIロールプレイ" />
+    <meta property="og:description" content="MiniTavern Ultra 1.1.0。音声入力、画像入力、18の表示言語に対応。スマホ、タブレット、折りたたみ端末でAIロールプレイを楽しめます。" />
+    <meta property="og:image" content="https://minitavern.github.io/ultra_website/release/tavern.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://minitavern.github.io/ultra_website/release/tavern.webp" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"MiniTavern Ultra","url":"https://minitavern.github.io/ultra_website/ja/","description":"MiniTavern Ultra 1.1.0。音声入力、画像入力、18の表示言語に対応。スマホ、タブレット、折りたたみ端末でAIロールプレイを楽しめます。","inLanguage":["ja"]},{"@type":"SoftwareApplication","name":"MiniTavern Ultra","applicationCategory":"EntertainmentApplication","operatingSystem":"iOS, Android","description":"MiniTavern Ultra 1.1.0。音声入力、画像入力、18の表示言語に対応。スマホ、タブレット、折りたたみ端末でAIロールプレイを楽しめます。","inLanguage":["en","ja","ru","es","pt-BR","ko","de","fr","it","nl","pl","tr","vi","id","th","zh-CN","zh-TW","zh-HK"],"image":"https://minitavern.github.io/ultra_website/app-logo.png","downloadUrl":["https://apps.apple.com/us/app/minitavern-ultra/id6777945004","https://play.google.com/store/apps/details?id=com.kongyou.tavern.app"],"featureList":["音声入力","画像入力","画像生成","18の言語","対応画面","キャラクターを作成・インポート","自分のモデルを接続","長く続く物語の世界設定"]}]}</script>
+    <link rel="icon" type="image/png" href="/ultra_website/favicon.png" />
+    <link rel="apple-touch-icon" href="/ultra_website/app-logo.png" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-5K5E93RDT0"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
+      function gtag() { dataLayer.push(arguments); }
       gtag("js", new Date());
       gtag("config", "G-5K5E93RDT0");
     </script>
-    <link rel="canonical" href="https://minitavern.github.io/ultra_website/ja/" />
-        <link rel="alternate" hreflang="zh-CN" href="https://minitavern.github.io/ultra_website/" />
-    <link rel="alternate" hreflang="zh-TW" href="https://minitavern.github.io/ultra_website/zh-TW/" />
-    <link rel="alternate" hreflang="en" href="https://minitavern.github.io/ultra_website/en/" />
-    <link rel="alternate" hreflang="de" href="https://minitavern.github.io/ultra_website/de/" />
-    <link rel="alternate" hreflang="ja" href="https://minitavern.github.io/ultra_website/ja/" />
-    <link rel="alternate" hreflang="ko" href="https://minitavern.github.io/ultra_website/ko/" />
-    <link rel="alternate" hreflang="x-default" href="https://minitavern.github.io/ultra_website/" />
-<meta property="og:type" content="website" />
-    <meta property="og:site_name" content="MiniTavern Ultra" />
-    <meta property="og:title" content="MiniTavern Ultra — スマホでAIロールプレイ／キャラカード" />
-    <meta
-      property="og:description"
-      content="スマホのAIロールプレイ。一文でキャラカード、または v2 / v3 を取り込み。GPT、Claude、OpenRouter、ローカルモデル。鍵は端末に。ワールドブック、正規表現、プリセット、画像認識と画像返信。バックアップとチャットアーカイブも。"
-    />
-    <meta property="og:url" content="https://minitavern.github.io/ultra_website/ja/" />
-    <meta property="og:image" content="https://minitavern.github.io/ultra_website/overview-hero.png" />
-    <meta property="og:locale" content="ja_JP" />
-    <meta property="og:locale:alternate" content="zh_CN" />
-    <meta property="og:locale:alternate" content="zh_TW" />
-    <meta property="og:locale:alternate" content="en_US" />
-    <meta property="og:locale:alternate" content="de_DE" />
-    <meta property="og:locale:alternate" content="ko_KR" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="MiniTavern Ultra — スマホでAIロールプレイ／キャラカード" />
-    <meta
-      name="twitter:description"
-      content="スマホのAIロールプレイ。一文でキャラカード、または v2 / v3 を取り込み。GPT、Claude、OpenRouter、ローカルモデル。鍵は端末に。ワールドブック、正規表現、プリセット、画像認識と画像返信。バックアップとチャットアーカイブも。"
-    />
-    <meta name="twitter:image" content="https://minitavern.github.io/ultra_website/overview-hero.png" />
-    <title>MiniTavern Ultra — スマホでAIロールプレイ／キャラカード</title>
-    <link rel="icon" type="image/png" href="/ultra_website/app-logo.png" />
-    <link rel="apple-touch-icon" href="/ultra_website/app-logo.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Syne:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "WebSite",
-            "name": "MiniTavern Ultra",
-            "alternateName": [
-              "超迷你酒馆",
-              "迷你酒馆",
-              "AI酒馆"
-            ],
-            "url": "https://minitavern.github.io/ultra_website/ja/",
-            "description": "スマホのAIロールプレイ。一文でキャラカード、または v2 / v3 を取り込み。GPT、Claude、OpenRouter、ローカルモデル。鍵は端末に。ワールドブック、正規表現、プリセット、画像認識と画像返信。バックアップとチャットアーカイブも。",
-            "inLanguage": [
-              "zh-CN",
-              "zh-TW",
-              "en",
-              "de",
-              "ja",
-              "ko"
-            ],
-            "publisher": {
-              "@type": "Organization",
-              "name": "MiniTavern",
-              "email": "minitavern.support@gmail.com",
-              "url": "https://minitavern.github.io/ultra_website/",
-              "logo": "https://minitavern.github.io/ultra_website/app-logo.png"
-            }
-          },
-          {
-            "@type": "SoftwareApplication",
-            "name": "MiniTavern Ultra",
-            "alternateName": [
-              "超迷你酒馆",
-              "迷你酒馆"
-            ],
-            "applicationCategory": "EntertainmentApplication",
-            "operatingSystem": "iOS, Android",
-            "description": "スマホのAIロールプレイ。一文でキャラカード、または v2 / v3 を取り込み。GPT、Claude、OpenRouter、ローカルモデル。鍵は端末に。ワールドブック、正規表現、プリセット、画像認識と画像返信。バックアップとチャットアーカイブも。",
-            "image": "https://minitavern.github.io/ultra_website/app-logo.png",
-            "offers": {
-              "@type": "Offer",
-              "url": "https://apps.apple.com/us/app/minitavern-ultra/id6777945004"
-            },
-            "downloadUrl": [
-              "https://apps.apple.com/us/app/minitavern-ultra/id6777945004",
-              "https://play.google.com/store/apps/details?id=com.kongyou.tavern.app"
-            ],
-            "featureList": [
-              "一文、または v2 / v3 カード",
-              "GPT、Claude、OpenRouter、またはローカル",
-              "ワールドブックは作成も取り込みも",
-              "正規表現は作成も取り込みも",
-              "画像を読み、人を見分け、画像で返す",
-              "全量バックアップで機種変更",
-              "チャットアーカイブ",
-              "プロンプトプリセット",
-              "チャットごとに別設定"
-            ]
-          }
-        ]
-      }
-    </script>
-<script type="application/ld+json" id="faq-ld">
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Ultra と通常の MiniTavern は何が違いますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ultra は広告のない版です。追加の利用制限もなく、一度購入すればずっと使えます。機能は通常版より多く、より開かれていて、新しい機能は Ultra に先に入ります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Ultra は何を目指していますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "AI 時代の汎用ターミナルを目指します。あらゆる大規模モデルにつなぎ、ひらめきはすべてあなたから始まります。モデルごとの適合に悩まず、自分の AI 創作に集中し、どんな閃きも早く形にします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Ultra には今どんな機能がありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "AI でのキャラクター作成、AI 小説、画像の理解、音声入力、AI 画像生成はすでに使えます。このあと AI 動画、AI 音楽、複数人でのチャットを加えます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "ユーザーデータの安全は守られますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ultra は端末の中だけで完結する、個人の創作ツールです。設定した API キーはこの端末にだけ残ります。チャット記録もこの端末にだけ保存されます。定期的にバックアップでき、削除すると戻せません。創作データはこちらでは保存しません。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "通常版があるのに、なぜ Ultra を出すのですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "通常版は SillyTavern を使ったことのない人向けです。モデルを内蔵し、すぐに AI ロールプレイを試せますが、その分コミュニティの規則に合わせた範囲になります。Ultra は SillyTavern に慣れた人のための、深くカスタマイズできるモバイル版です。API キーとキャラクターカードは自分で定義し、生成された内容は当社のものではないので、より多くの機能を開けます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "持っているキャラクターカードは読み込めますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "はい。PNG と JSON は主流のキャラクターカード v2、v3 に対応します。ワールドブック、正規表現、SillyTavern のプリセットも読み込め、続きから遊べます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "API キーは自分で用意する必要がありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "はい。Ultra にモデルの利用枠は入っていません。GPT、Claude、OpenRouter のほか、同じ LAN の Ollama や LM Studio にも接続できます。キーはあなたのスマホの安全な保存領域にだけ保存されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "MiniTavern と SillyTavern は何が違いますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "MiniTavern はスマホで使う SillyTavern です。キャラクターカード、ワールドブック、正規表現、プリセットをそのまま持ち込めます。パソコン版は自分で環境を用意します。MiniTavern はストアから入れられ、同じ深さのロールプレイをその手間なしで始められます。"
-            }
-          }
-        ]
-      }
-    </script>
-    <script type="module" crossorigin src="/ultra_website/assets/index-tS-OSPl-.js"></script>
-    <link rel="stylesheet" crossorigin href="/ultra_website/assets/index-_y2Nx-DA.css">
+    <script type="module" crossorigin src="/ultra_website/assets/index-CGleJRwL.js"></script>
+    <link rel="stylesheet" crossorigin href="/ultra_website/assets/index-BqmoW6WG.css">
   </head>
-  <body>
-    <div class="bg-glow" aria-hidden="true"></div>
-    <div class="bg-grid" aria-hidden="true"></div>
+  <body id="top">
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M5 8h14M5 16h14"/></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+      <symbol id="icon-down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+      <symbol id="icon-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="13" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3"/></symbol>
+      <symbol id="icon-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m3.5 17 4-4 3 3 4-5 6 6"/></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></symbol>
+      <symbol id="icon-tablet" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M11 18h2"/></symbol>
+      <symbol id="icon-fold" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14"/></symbol>
+      <symbol id="icon-cards" viewBox="0 0 24 24"><rect x="8" y="4" width="12" height="16" rx="2"/><path d="M5 7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2m7-8h4m-2-2v4"/></symbol>
+      <symbol id="icon-model" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3m-6 14v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+      <symbol id="icon-world" viewBox="0 0 24 24"><path d="M12 6c-3-3-7-3-9-2v15c4-1 7-1 9 1 2-2 5-2 9-1V4c-2-1-6-1-9 2Zm0 0v14"/></symbol>
+      <symbol id="icon-archive" viewBox="0 0 24 24"><path d="M5 9v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/><rect x="3" y="4" width="18" height="5" rx="1"/></symbol>
+      <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+      <symbol id="icon-sparkles" viewBox="0 0 24 24"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></symbol>
+      <symbol id="icon-video" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z"/></symbol>
+      <symbol id="icon-music" viewBox="0 0 24 24"><path d="M10 17V5l10-2v12M10 9l10-2"/><ellipse cx="7" cy="17" rx="3" ry="2"/><ellipse cx="17" cy="15" rx="3" ry="2"/></symbol>
+      <symbol id="icon-group" viewBox="0 0 24 24"><path d="M7 19H3v-2a4 4 0 0 1 4-4m10 6h4v-2a4 4 0 0 0-4-4M6 10a2 2 0 0 1 0-4m12 4a2 2 0 0 0 0-4m-10 13v-2a4 4 0 0 1 8 0v2Z"/><circle cx="12" cy="8" r="3"/></symbol>
+      <symbol id="icon-looks" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 0-9 9h1a2 2 0 0 0 1.5-3.3 2 2 0 0 1 1.5-3.2h2.5A2.5 2.5 0 0 0 21 12Z"/><path d="M7.5 11h.01M10 7.5h.01m4.5 0h.01M17 10h.01" stroke-width="2.5"/></symbol>
+      <symbol id="icon-adjust" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h5m4 0h9"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></symbol>
+    </svg>
+    <a class="skip" href="#content" data-copy="skip">本文へ移動</a>
 
-    <header class="topbar" id="topbar">
-      <a class="brand" href="#top">
-        <img class="brand-logo" src="/ultra_website/app-logo.png" width="36" height="36" alt="MiniTavern" />
-        <span class="brand-lockup">
-          <span class="brand-text is-mark">
-            <span class="brand-en" data-i18n="brandName">MiniTavern</span>
-            <span class="brand-zh" data-i18n="brandSub">Ultra</span>
-          </span>
-          <span class="brand-tagline" data-i18n="heroTagline">调教只属于你的女仆</span>
-        </span>
-      </a>
-
-      <nav class="nav" aria-label="primary">
-        <a href="#top" data-i18n="navHome">首页</a>
-        <a
-          data-i18n="navDocs"
-          data-link="docs"
-          href="https://minitavern.github.io/ultra_guides/manual/"
-          rel="noopener"
-          target="_blank"
-          >文档</a
-        >
-        <a
-          data-i18n="navCloud"
-          data-link="cloud"
-          href="https://minitavern.github.io/ultra_guides/free-cloud/"
-          rel="noopener"
-          target="_blank"
-          >免费云端</a
-        >
-        <a
-          data-i18n="navLocal"
-          data-link="local"
-          href="https://minitavern.github.io/ultra_guides/local/"
-          rel="noopener"
-          target="_blank"
-          >本地模型部署</a
-        >
-      </nav>
-
-      <div class="topbar-end">
-        <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
-          <span></span><span></span>
-        </button>
+    <header class="mast" id="topbar">
+      <div class="mast-inner wrap">
+        <a class="brand" href="#top">
+          <img class="brand-logo" src="/ultra_website/app-logo.png" width="42" height="42" alt="" />
+          <span class="brand-wordmark">MiniTavern <strong>Ultra</strong></span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="MiniTavern">
+          <a href="#chat" data-copy="navInputs" data-nav="chat">チャット</a>
+          <a href="#devices" data-copy="navDevices" data-nav="devices">対応画面</a>
+          <a href="#features" data-copy="navFeatures" data-nav="features">キャラクターと世界</a>
+          <a href="https://minitavern.github.io/ultra_guides/ja/manual/" data-link="docs" data-copy="guide">ユーザーガイド</a>
+        </nav>
+        <div class="mast-actions">
+          <details class="language">
+            <summary aria-label="言語を選択" aria-controls="language-menu">
+              <svg class="icon" aria-hidden="true"><use href="#icon-globe"/></svg>
+              <span >日本語</span>
+              <svg class="icon chevron" aria-hidden="true"><use href="#icon-down"/></svg>
+            </summary>
+            <ul class="lang-menu" id="language-menu"><li><a href="/ultra_website/en/" lang="en" hreflang="en">English</a></li>
+<li><a href="/ultra_website/ja/" lang="ja" hreflang="ja" aria-current="page">日本語</a></li>
+<li><a href="/ultra_website/ru/" lang="ru" hreflang="ru">Русский</a></li>
+<li><a href="/ultra_website/es/" lang="es" hreflang="es">Español</a></li>
+<li><a href="/ultra_website/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/ultra_website/ko/" lang="ko" hreflang="ko">한국어</a></li>
+<li><a href="/ultra_website/de/" lang="de" hreflang="de">Deutsch</a></li>
+<li><a href="/ultra_website/fr/" lang="fr" hreflang="fr">Français</a></li>
+<li><a href="/ultra_website/it/" lang="it" hreflang="it">Italiano</a></li>
+<li><a href="/ultra_website/nl/" lang="nl" hreflang="nl">Nederlands</a></li>
+<li><a href="/ultra_website/pl/" lang="pl" hreflang="pl">Polski</a></li>
+<li><a href="/ultra_website/tr/" lang="tr" hreflang="tr">Türkçe</a></li>
+<li><a href="/ultra_website/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+<li><a href="/ultra_website/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+<li><a href="/ultra_website/th/" lang="th" hreflang="th">ไทย</a></li>
+<li><a href="/ultra_website/" lang="zh-CN" hreflang="zh-CN">简体中文</a></li>
+<li><a href="/ultra_website/zh-TW/" lang="zh-TW" hreflang="zh-TW">繁體中文（臺灣）</a></li>
+<li><a href="/ultra_website/zh-HK/" lang="zh-HK" hreflang="zh-HK">繁體中文（香港）</a></li></ul>
+          </details>
+          <a class="mast-download" href="#get-app" data-copy="download" data-nav="download">アプリを入手</a>
+          <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="ナビゲーション" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+          </button>
+        </div>
       </div>
     </header>
 
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-slogan">
-        <div class="hero-main">
-          <h1 id="hero-slogan" class="hero-slogan" data-i18n="heroSlogan">创造你的AI伙伴，开始你们的故事</h1>
-          <p class="lede" data-i18n="heroLede">
-            一句话生成角色卡，或导入主流 v2、v3 卡，马上入戏。GPT、Claude、OpenRouter 和本地模型都能接，密钥留在手机里。世界书、正则、预设稳住长线；识图、识人和回复图片让对话更沉浸。
-          </p>
-
-          <div class="store-row hero-stores">
+    <main id="content">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-grid wrap">
+          <div class="hero-copy">
+            <p class="release-label"><span></span> MiniTavern Ultra <b>1.1.0</b></p>
+            <h1 id="hero-heading">
+              <span data-copy="heroTitle">キャラクターに出会い、</span>
+              <span data-copy="heroAccent">物語を紡ごう。</span>
+            </h1>
+            <p class="hero-lead" data-copy="heroLead">一枚のキャラクターカードから。自分のAIモデルをつなぎ、文字や声、画像でシーンの続きを描こう。</p>
+            <div class="store-row">
             <div class="store-wrap">
               <a
                 class="store-btn"
@@ -277,13 +146,13 @@
                   />
                 </svg>
                 <span class="store-copy">
-                  <span class="store-name" data-i18n="storeIos">App Store</span>
-                  <span class="store-sub" data-i18n="storeIosSub">iPhone / iPad</span>
+                  <span class="store-name">App Store</span>
+                  <span class="store-sub">iPhone / iPad / Duo</span>
                 </span>
               </a>
-              <div class="store-qr" aria-hidden="true">
+              <div class="store-qr" hidden>
                 <img class="store-qr-img" alt="" width="168" height="168" />
-                <span data-i18n="storeQrHint">扫码下载</span>
+                <span data-copy="qr">スキャンしてダウンロード</span>
               </div>
             </div>
 
@@ -302,50 +171,286 @@
                   />
                 </svg>
                 <span class="store-copy">
-                  <span class="store-name" data-i18n="storeAndroid">Google Play</span>
+                  <span class="store-name">Google Play</span>
                 </span>
               </a>
-              <div class="store-qr" aria-hidden="true">
+              <div class="store-qr" hidden>
                 <img class="store-qr-img" alt="" width="168" height="168" />
-                <span data-i18n="storeQrHint">扫码下载</span>
+                <span data-copy="qr">スキャンしてダウンロード</span>
               </div>
             </div>
           </div>
+            <div class="hero-specs">
+              <a href="#chat"><svg class="icon" aria-hidden="true"><use href="#icon-mic"/></svg><span data-copy="voice">音声入力</span></a>
+              <a href="#chat"><svg class="icon" aria-hidden="true"><use href="#icon-image"/></svg><span data-copy="photo">画像入力</span></a>
+              <a href="#languages"><svg class="icon" aria-hidden="true"><use href="#icon-globe"/></svg><span data-copy="languageCount">18の言語</span></a>
+            </div>
+          </div>
+          <div class="hero-showcase">
+            <img class="hero-art" src="/ultra_website/release/photographer.webp" width="1440" height="959" alt="" fetchpriority="high" />
+            <div class="hero-device device-frame">
+              <img src="/ultra_website/release/ja/phone.webp" alt="キャラクターアーカイブを開き、名前やタグで探せます。" width="505" height="1100" />
+            </div>
+          </div>
         </div>
-
-        <a class="scroll-hint" href="#chat-demo">
-          <span class="scroll-mouse" aria-hidden="true"><span></span></span>
-          <span data-i18n="scrollDown">向下滑动</span>
-          <span class="scroll-arrow" aria-hidden="true">↓</span>
-        </a>
       </section>
 
-      <section class="chat-demo" id="chat-demo" aria-label="chat demo">
+      <section class="landing-section wrap" id="chat" aria-labelledby="chat-heading">
+        <div class="section-intro">
+          <p class="section-label" data-copy="navInputs">チャット</p>
+          <h2 id="chat-heading" data-copy="inputTitle">声と画像で、物語が広がる。</h2>
+        </div>
+        <div class="input-grid">
+          <article class="input-card voice-card">
+            <div class="input-visual" aria-hidden="true">
+              <div class="voice-preview">
+                <div class="voice-row">
+                  <span class="voice-mic"><svg class="icon" aria-hidden="true"><use href="#icon-mic"/></svg></span>
+                  <div class="waveform"><i style="--level:12"></i><i style="--level:20"></i><i style="--level:15"></i><i style="--level:29"></i><i style="--level:41"></i><i style="--level:22"></i><i style="--level:15"></i><i style="--level:35"></i><i style="--level:53"></i><i style="--level:34"></i><i style="--level:17"></i><i style="--level:27"></i><i style="--level:42"></i><i style="--level:57"></i><i style="--level:39"></i><i style="--level:19"></i><i style="--level:29"></i><i style="--level:43"></i><i style="--level:28"></i><i style="--level:13"></i><i style="--level:23"></i><i style="--level:33"></i><i style="--level:19"></i><i style="--level:9"></i></div>
+                  <span class="voice-check"><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg></span>
+                </div>
+                <div class="voice-draft" data-copy="voiceSample">雨がやんだ瞬間を撮って。</div>
+              </div>
+            </div>
+            <div class="input-copy">
+              <h3 data-copy="voice">音声入力</h3>
+              <p data-copy="voiceBody">マイクをタップして次の台詞を話すと、端末が文字に変換します。下書きを編集してから送信できます。</p>
+            </div>
+          </article>
+          <article class="input-card photo-card">
+            <div class="input-visual" aria-hidden="true">
+              <div class="photo-preview">
+                <img src="/ultra_website/release/photographer.webp" width="1440" height="959" loading="lazy" alt="" />
+                <div class="photo-draft">
+                  <svg class="icon" aria-hidden="true"><use href="#icon-image"/></svg>
+                  <span data-copy="photoSample">ほら、雨がやんだよ。</span>
+                </div>
+              </div>
+            </div>
+            <div class="input-copy">
+              <h3 data-copy="photo">画像入力</h3>
+              <p data-copy="photoBody">アルバムから選ぶか、その場で撮影。画像対応モデルか、設定済みの画像認識モデルを使えば、キャラクターが画像を理解できます。</p>
+            </div>
+          </article>
+          <article class="input-card generation-card">
+            <div class="input-visual" aria-hidden="true">
+              <div class="generated-preview">
+                <img src="/ultra_website/release/generated-scene.webp" width="600" height="900" loading="lazy" alt="" />
+                <span><svg class="icon" aria-hidden="true"><use href="#icon-sparkles"/></svg></span>
+              </div>
+            </div>
+            <div class="input-copy">
+              <h3 data-copy="imageGen">画像生成</h3>
+              <p data-copy="imageGenBody">画像生成サービスを設定すると、今のシーンや自由なプロンプトから画像を生成できます。キャラクターがチャット内で画像を返すこともできます。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="device-section" id="devices" aria-labelledby="devices-heading">
+        <div class="wrap">
+          <div class="section-intro">
+            <p class="section-label" data-copy="navDevices">対応画面</p>
+            <h2 id="devices-heading" data-copy="screenTitle">画面を広げて、物語を続けよう。</h2>
+            <p data-copy="screenLead">スマホのキャラクターアーカイブから、タブレットや折りたたみ端末の分割表示まで。新しいUIは画面の幅に合わせて変化します。</p>
+          </div>
+          <fieldset class="device-gallery">
+            <legend class="visually-hidden" data-copy="navDevices">対応画面</legend>
+            <input class="visually-hidden" id="view-phone" type="radio" name="device" value="phone" />
+            <input class="visually-hidden" id="view-tablet" type="radio" name="device" value="tablet" />
+            <input class="visually-hidden" id="view-fold" type="radio" name="device" value="fold" checked />
+            <div class="device-controls">
+              <label for="view-phone"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg><span data-copy="phone">スマートフォン</span></label>
+              <label for="view-tablet"><svg class="icon" aria-hidden="true"><use href="#icon-tablet"/></svg><span data-copy="tablet">タブレット</span></label>
+              <label for="view-fold"><svg class="icon" aria-hidden="true"><use href="#icon-fold"/></svg><span data-copy="fold">折りたたみ端末</span></label>
+            </div>
+            <div class="device-stage">
+              <div class="device-panel" data-panel="phone">
+                <div class="device-track" id="gallery-phone" tabindex="0" role="region" aria-label="スマートフォン">
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/ja/phone.webp" width="505" height="1100" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="phoneNote">キャラクターアーカイブを開き、名前やタグで探せます。</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/ja/phone-chat.webp" width="455" height="989" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="shotGen">キャラクターがシーンに合わせた画像を返します。</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/ja/phone-create.webp" width="455" height="989" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="shotCreate">カードを取り込むか、AIにキャラクターと冒頭の下書きを頼めます。</figcaption>
+                  </figure>
+                </div>
+                <button class="device-arrow" type="button" data-step="-1" aria-label="前のプレビュー" aria-controls="gallery-phone" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+                <output class="device-count" aria-live="polite" aria-atomic="true" hidden>
+                  <span></span><span class="visually-hidden"></span>
+                </output>
+                <button class="device-arrow" type="button" data-step="1" aria-label="次のプレビュー" aria-controls="gallery-phone" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+              </div>
+              <div class="device-panel" data-panel="tablet">
+                <div class="device-track" id="gallery-tablet" tabindex="0" role="region" aria-label="タブレット">
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/ja/tablet.webp" width="838" height="1100" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="tabletNote">片側に設定メニュー、もう片側にテーマ、文字サイズ、各種オプションを表示します。</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/ja/tablet-cards.webp" width="740" height="958" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="phoneNote">キャラクターアーカイブを開き、名前やタグで探せます。</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/ja/tablet-chat.webp" width="740" height="958" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="shotGen">キャラクターがシーンに合わせた画像を返します。</figcaption>
+                  </figure>
+                </div>
+                <button class="device-arrow" type="button" data-step="-1" aria-label="前のプレビュー" aria-controls="gallery-tablet" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+                <output class="device-count" aria-live="polite" aria-atomic="true" hidden>
+                  <span></span><span class="visually-hidden"></span>
+                </output>
+                <button class="device-arrow" type="button" data-step="1" aria-label="次のプレビュー" aria-controls="gallery-tablet" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+              </div>
+              <div class="device-panel" data-panel="fold">
+                <div class="device-track" id="gallery-fold" tabindex="0" role="region" aria-label="折りたたみ端末">
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/ja/fold.webp" width="1120" height="785" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="foldNote">画面を開けば、キャラクターのプロフィールを読みながらチャットを続けられます。</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/ja/fold-cards.webp" width="960" height="684" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="phoneNote">キャラクターアーカイブを開き、名前やタグで探せます。</figcaption>
+                  </figure>
+                  <figure class="device-slide">
+                    <div class="device-screen">
+                      <div class="device-frame">
+                        <img src="/ultra_website/release/ja/fold-threads.webp" width="960" height="684" loading="lazy" alt="" />
+                      </div>
+                    </div>
+                    <figcaption data-copy="shotThreads">会話の記録から前回の物語を再開できます。</figcaption>
+                  </figure>
+                </div>
+                <button class="device-arrow" type="button" data-step="-1" aria-label="前のプレビュー" aria-controls="gallery-fold" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+                <output class="device-count" aria-live="polite" aria-atomic="true" hidden>
+                  <span></span><span class="visually-hidden"></span>
+                </output>
+                <button class="device-arrow" type="button" data-step="1" aria-label="次のプレビュー" aria-controls="gallery-fold" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </button>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="landing-section wrap" id="features" aria-labelledby="features-heading">
+        <div class="section-intro">
+          <p class="section-label" data-copy="navFeatures">キャラクターと世界</p>
+          <h2 id="features-heading" data-copy="featureTitle">自分らしい物語をつくろう。</h2>
+        </div>
+        <div class="capability-grid">
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-cards"/></svg></span>
+            <h3 data-copy="cards">キャラクターを作成・インポート</h3>
+            <p data-copy="cardsBody">PNGやJSONのカード、リンクを取り込めます。一文の設定からAIにキャラクターと冒頭を作ってもらうこともできます。</p>
+          </article>
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-model"/></svg></span>
+            <h3 data-copy="models">自分のモデルを接続</h3>
+            <p data-copy="modelsBody">GPT、Claude、OpenRouterなどのサービスや、自分で動かすOllama、LM Studioを利用できます。</p>
+          </article>
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-world"/></svg></span>
+            <h3 data-copy="worlds">長く続く物語の世界設定</h3>
+            <p data-copy="worldsBody">世界書で場所や人物関係を補い、正規表現やプロンプトプリセットで見せ方を調整できます。</p>
+          </article>
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-archive"/></svg></span>
+            <h3 data-copy="archive">物語を持ち歩こう</h3>
+            <p data-copy="archiveBody">カードとチャットは端末に保存されます。会話の書き出しや、完全なバックアップから別の端末への復元が可能です。</p>
+          </article>
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-looks"/></svg></span>
+            <h3 data-copy="looks">チャットの外観をカスタマイズ</h3>
+            <p data-copy="looksBody">会話ごとに背景を変更し、通常、没入、ビジュアルノベルの表示モードを選べます。</p>
+          </article>
+          <article class="capability">
+            <span class="capability-icon"><svg class="icon" aria-hidden="true"><use href="#icon-adjust"/></svg></span>
+            <h3 data-copy="perChat">会話ごとの設定</h3>
+            <p data-copy="perChatBody">会話ごとにモデル、ペルソナ、世界書、プロンプトプリセットを選べます。同じキャラクターで別の物語を楽しめます。</p>
+          </article>
+        </div>
+        <aside class="beta-features" aria-labelledby="beta-heading">
+          <h3 id="beta-heading" data-copy="beta">クローズドテスト中</h3>
+          <ul>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-video"/></svg><span data-copy="videoGen">動画生成</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-music"/></svg><span data-copy="musicGen">音楽制作</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-group"/></svg><span data-copy="groupChat">グループチャット</span></li>
+          </ul>
+        </aside>
+      </section>
+
+      <!-- tour-start -->
+      <details class="tour" id="product-tour">
+        <summary class="wrap"><span data-i18n="journeyEyebrow">3 ステップ</span><svg class="icon" aria-hidden="true"><use href="#icon-down"/></svg></summary>
+        <div class="tour-content">
+          <section class="chat-demo" id="chat-demo" aria-labelledby="tour-chat">
         <div class="chat-demo-pin">
           <div class="chat-demo-copy">
-            <p class="chat-demo-eyebrow" data-i18n="chatDemoEyebrow">沉浸对话</p>
+            <p class="chat-demo-eyebrow" id="tour-chat" data-i18n="chatDemoEyebrow">チャット体験</p>
             <div class="chat-demo-acts" aria-live="polite">
               <div class="chat-demo-act is-active" data-act="0">
                 <span class="chat-demo-act-n">01</span>
-                <h2 data-i18n="chatDemoAct1Title">像真的在聊天一样</h2>
-                <p data-i18n="chatDemoAct1Body">
-                  开场白已就绪。向下滚动：输入框逐字打出你的话，点发送，角色再逐字回应——节奏跟 App
-                  里一样顺。
-                </p>
+                <h2 data-i18n="chatDemoAct1Title">本物のチャットみたいに</h2>
+                <p data-i18n="chatDemoAct1Body">オープニングは表示済み。スクロールすると入力欄に一字ずつ打たれ、送信、キャラがまた一字ずつ返す——アプリと同じリズム。</p>
               </div>
               <div class="chat-demo-act" data-act="1">
                 <span class="chat-demo-act-n">02</span>
-                <h2 data-i18n="chatDemoAct2Title">智能生图，画面跟着剧情走</h2>
-                <p data-i18n="chatDemoAct2Body">
-                  加号里的「生图」可按故事、最后一句或自由指令出图；角色也能直接把拍到的画面发回聊天里。
-                </p>
+                <h2 data-i18n="chatDemoAct2Title">スマート生成で物語に絵を</h2>
+                <p data-i18n="chatDemoAct2Body">＋の「生図」からストーリー・直前の発言・自由入力で画像生成。キャラも撮った画をそのままチャットに送れます。</p>
               </div>
               <div class="chat-demo-act" data-act="2">
                 <span class="chat-demo-act-n">03</span>
-                <h2 data-i18n="chatDemoAct3Title">上传图片，把现场塞进对话</h2>
-                <p data-i18n="chatDemoAct3Body">
-                  点加号打开相册或拍照，缩略图先挂在输入框上方，配上一句再发出。模型能识图、识人，角色也能把画面回复进对话。
-                </p>
+                <h2 data-i18n="chatDemoAct3Title">写真をアップロードして現場を足す</h2>
+                <p data-i18n="chatDemoAct3Body">＋でアルバムやカメラ。サムネが入力欄の上に乗り、一言添えて送信。モデルは画像を読み、誰が写っているか見分け、キャラも画像で返信できる。</p>
               </div>
             </div>
             <ol class="chat-demo-dots" aria-hidden="true">
@@ -357,31 +462,25 @@
         </div>
       </section>
 
-      <section class="chat-demo ai-create" id="ai-create" aria-label="ai create">
+      <section class="chat-demo ai-create" id="ai-create" aria-labelledby="tour-ai">
         <div class="chat-demo-pin">
           <div class="chat-demo-copy">
-            <p class="chat-demo-eyebrow" data-i18n="aiCreateEyebrow">AI 创建角色</p>
+            <p class="chat-demo-eyebrow" id="tour-ai" data-i18n="aiCreateEyebrow">AIでキャラ作成</p>
             <div class="chat-demo-acts" aria-live="polite">
               <div class="chat-demo-act is-active" data-act="0">
                 <span class="chat-demo-act-n">01</span>
-                <h2 data-i18n="aiCreateAct1Title">创建角色变得简单</h2>
-                <p data-i18n="aiCreateAct1Body">
-                  想要什么样的角色，一句话就能创建。白月光、青梅竹马，或任何一个你心里的人——写下来，就生成整张角色卡。
-                </p>
+                <h2 data-i18n="aiCreateAct1Title">キャラ作成が、ぐっと簡単に</h2>
+                <p data-i18n="aiCreateAct1Body">欲しいキャラを一文で。初恋でも幼なじみでも、心にあるその人を書くだけで、カード一枚が生まれます。</p>
               </div>
               <div class="chat-demo-act" data-act="1">
                 <span class="chat-demo-act-n">02</span>
-                <h2 data-i18n="aiCreateAct2Title">点一下，人设正在写好</h2>
-                <p data-i18n="aiCreateAct2Body">
-                  选好已经配置的模型，描述发出去就开始生成。参考图可以不传，一句话也够。
-                </p>
+                <h2 data-i18n="aiCreateAct2Title">タップすると、設定が書かれていく</h2>
+                <p data-i18n="aiCreateAct2Body">つなぎ済みのモデルを選んで説明を送るだけ。参考画像はなくても、一文で足ります。</p>
               </div>
               <div class="chat-demo-act" data-act="2">
                 <span class="chat-demo-act-n">03</span>
-                <h2 data-i18n="aiCreateAct3Title">预览里改完就能开聊</h2>
-                <p data-i18n="aiCreateAct3Body">
-                  名称、性格、情景和开场白一次给齐。每个字段都能改，满意了就创建角色。
-                </p>
+                <h2 data-i18n="aiCreateAct3Title">確認して直したら、すぐ話せる</h2>
+                <p data-i18n="aiCreateAct3Body">名前、性格、情景、挨拶がまとめて届きます。どの欄も直せます。よければ作成。</p>
               </div>
             </div>
             <ol class="chat-demo-dots" aria-hidden="true">
@@ -393,32 +492,26 @@
         </div>
       </section>
 
-      <section class="journey" id="journey" aria-label="product journey">
+      <section class="journey" id="journey" aria-labelledby="tour-steps">
         <div class="journey-pin">
           <div class="journey-stage">
             <div class="journey-copy">
-              <p class="journey-eyebrow" data-i18n="journeyEyebrow">三步上手</p>
+              <p class="journey-eyebrow" id="tour-steps" data-i18n="journeyEyebrow">3 ステップ</p>
               <div class="journey-acts" aria-live="polite">
                 <div class="journey-act is-active" data-act="0">
                   <span class="journey-act-n">01</span>
-                  <h2 data-i18n="journeyAct1Title">从空首页导入角色卡</h2>
-                  <p data-i18n="journeyAct1Body">
-                    首页空状态点「导入角色卡」→ 点示例卡弹出开场白 → 确认后进入对话。
-                  </p>
+                  <h2 data-i18n="journeyAct1Title">キャラカードを取り込む</h2>
+                  <p data-i18n="journeyAct1Body">「カード」からファイルやリンクで取り込み、プレビュー確認後に一覧へ——相棒づくりもロールプレイも同じ入口。</p>
                 </div>
                 <div class="journey-act" data-act="1">
                   <span class="journey-act-n">02</span>
-                  <h2 data-i18n="journeyAct2Title">聊天中配置模型</h2>
-                  <p data-i18n="journeyAct2Body">
-                    对话页点模型连接提示 → 新建模型连接、填密钥、选模型、测连成功后添加。
-                  </p>
+                  <h2 data-i18n="journeyAct2Title">モデル接続を新規作成</h2>
+                  <p data-i18n="journeyAct2Body">設定 → モデル → 新規：キーと Base URL を入れ、テスト成功後に一覧へ追加し、デフォルトにできます。</p>
                 </div>
                 <div class="journey-act" data-act="2">
                   <span class="journey-act-n">03</span>
-                  <h2 data-i18n="journeyAct3Title">发送消息，收到回复</h2>
-                  <p data-i18n="journeyAct3Body">
-                    模型就绪后回到聊天：发出第一条消息，角色气泡回复，故事真正开始。
-                  </p>
+                  <h2 data-i18n="journeyAct3Title">オープニングを選んで会話開始</h2>
+                  <p data-i18n="journeyAct3Body">カードから開くか「チャット」一覧へ。オープニングを確認したら会話へ——物語をポケットに。</p>
                 </div>
               </div>
               <ol class="journey-dots" aria-hidden="true">
@@ -433,20 +526,22 @@
         </div>
       </section>
 
-      <section class="deepen" id="deepen" aria-label="deepen demo">
+      <section class="deepen" id="deepen">
         <div class="deepen-pin">
           <div class="deepen-stage-host" aria-hidden="true"></div>
         </div>
       </section>
+        </div>
+      </details>
+      <!-- tour-end -->
 
-      <section class="get-app" id="get-app">
-        <div class="get-app-inner">
-          <p class="get-app-eyebrow" data-i18n="brandSub">Ultra</p>
-          <h2 data-i18n="getAppTitle">获取 MiniTavern Ultra</h2>
-          <p class="get-app-lede" data-i18n="getAppBody">
-            前往 App Store 或 Google Play 下载。一句话建卡，或导入 v2 / v3 角色卡，开始你们的故事。
-          </p>
-          <div class="store-row get-app-stores">
+      <section class="download-panel wrap" id="get-app" aria-labelledby="download-heading">
+        <div class="download-inner">
+          <img src="/ultra_website/release/tavern.webp" width="1440" height="617" loading="lazy" alt="" />
+          <div class="download-copy">
+            <h2 id="download-heading" data-copy="ctaTitle">次のシーンは、あなたから。</h2>
+            <p data-copy="ctaBody">iOSやAndroidで物語を始めよう。チャットの前に自分のモデルを接続してください。</p>
+            <div class="store-row">
             <div class="store-wrap">
               <a
                 class="store-btn"
@@ -462,15 +557,16 @@
                   />
                 </svg>
                 <span class="store-copy">
-                  <span class="store-name" data-i18n="storeIos">App Store</span>
-                  <span class="store-sub" data-i18n="storeIosSub">iPhone / iPad</span>
+                  <span class="store-name">App Store</span>
+                  <span class="store-sub">iPhone / iPad / Duo</span>
                 </span>
               </a>
-              <div class="store-qr" aria-hidden="true">
+              <div class="store-qr" hidden>
                 <img class="store-qr-img" alt="" width="168" height="168" />
-                <span data-i18n="storeQrHint">扫码下载</span>
+                <span data-copy="qr">スキャンしてダウンロード</span>
               </div>
             </div>
+
             <div class="store-wrap">
               <a
                 class="store-btn"
@@ -486,209 +582,57 @@
                   />
                 </svg>
                 <span class="store-copy">
-                  <span class="store-name" data-i18n="storeAndroid">Google Play</span>
+                  <span class="store-name">Google Play</span>
                 </span>
               </a>
-              <div class="store-qr" aria-hidden="true">
+              <div class="store-qr" hidden>
                 <img class="store-qr-img" alt="" width="168" height="168" />
-                <span data-i18n="storeQrHint">扫码下载</span>
+                <span data-copy="qr">スキャンしてダウンロード</span>
               </div>
             </div>
           </div>
-          <div class="get-app-cta">
-            <a
-              class="btn btn-primary"
-              data-i18n="startGuide"
-              data-link="getting-started"
-              href="https://minitavern.github.io/ultra_guides/manual/getting-started"
-              rel="noopener"
-              >从新手指南开始</a
-            >
-            <a
-              class="btn btn-ghost"
-              data-i18n="startLocal"
-              data-link="local"
-              href="https://minitavern.github.io/ultra_guides/local/"
-              rel="noopener"
-              >本地模型快速上手</a
-            >
+            <a class="guide-link" href="https://minitavern.github.io/ultra_guides/ja/manual/" data-link="docs"><span data-copy="guide">ユーザーガイド</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
           </div>
-          <p class="get-app-note">
-            <span data-i18n="getAppNote">使用问题可先看</span>
-            <a data-i18n="getAppNoteLink" data-link="docs" href="https://minitavern.github.io/ultra_guides/manual/" rel="noopener"
-              >用户手册</a
-            >
-          </p>
         </div>
       </section>
-
-      <section class="section features" id="features">
-        <div class="section-head features-head">
-          <h2 data-i18n="featuresTitle">这些，都可以拿来用</h2>
-          <p data-i18n="featuresLede">建卡、接模型、稳住长线、把数据和剧情带走。密钥只留在本机。聊天记录只保存在本机，你可以定期备份，删除后无法找回。我们不保存你的创作数据。</p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-item">
-            <h3 data-i18n="feature1Title">一句话建卡，v2 / v3 也能带进来</h3>
-            <p data-i18n="feature1Body">描述想要的人，生成名称、人设和开场白，预览后开聊。PNG / JSON 对齐主流角色卡 v2、v3，导入即可接着演。</p>
-          </article>
-          <article class="feature-item">
-            <h3 data-i18n="feature2Title">GPT、Claude、OpenRouter 或本地模型</h3>
-            <p data-i18n="feature2Body">自备密钥直连主流平台，也能接同一局域网的 Ollama、LM Studio。密钥放在本机安全存储，聊天记录只保存在本机。</p>
-          </article>
-          <article class="feature-item">
-            <h3 data-i18n="feature3Title">世界书，创建或导入</h3>
-            <p data-i18n="feature3Body">自己写条目，或导入已有世界书。关键词触发设定，长线故事不走样。</p>
-          </article>
-          <article class="feature-item">
-            <h3 data-i18n="feature4Title">正则，创建或导入</h3>
-            <p data-i18n="feature4Body">新建规则，或导入 SillyTavern 正则。状态栏和展示按你的写法呈现。</p>
-          </article>
-          <article class="feature-item">
-            <h3 data-i18n="feature5Title">识图、识人、回复图片</h3>
-            <p data-i18n="feature5Body">对话能看懂你发的图，认出画面里的人。角色也可以按剧情把图片回复进聊天。</p>
-          </article>
-          <article class="feature-item">
-            <h3 data-i18n="feature6Title">全量备份，换机带走</h3>
-            <p data-i18n="feature6Body">角色、聊天、世界书和正则打成一份备份。要不要带上密钥由你决定，恢复后接着聊。</p>
-          </article>
-          <article class="feature-item">
-            <h3 data-i18n="feature7Title">聊天存档</h3>
-            <p data-i18n="feature7Body">单聊导出存档，合并进旧对话，或作为新聊天导入。一条长线随时拆出来带走。</p>
-          </article>
-          <article class="feature-item">
-            <h3 data-i18n="feature8Title">提示词预设</h3>
-            <p data-i18n="feature8Body">搭一套提示词结构，或导入 SillyTavern 预设。换写法不用重写角色卡，采样仍在模型设置里。</p>
-          </article>
-          <article class="feature-item">
-            <h3 data-i18n="feature9Title">每一聊都能单独配</h3>
-            <p data-i18n="feature9Body">模型、预设、世界书、正则和生图可按会话覆盖。多条故事各演各的，互不打扰。</p>
-          </article>
-        </div>
-      </section>
-<section class="section faq" id="faq" aria-labelledby="faq-title">
-      <div class="section-head faq-head">
-        <h2 id="faq-title" data-i18n="faqTitle">よくある質問</h2>
-        <p data-i18n="faqLede">Ultra と通常版の違い、できること、データがどこに残るか。</p>
-      </div>
-      <div class="faq-list">
-        <details class="faq-item" open>
-          <summary><h3 data-i18n="faq1Q">Ultra と通常の MiniTavern は何が違いますか？</h3></summary>
-          <p data-i18n="faq1A">Ultra は広告のない版です。追加の利用制限もなく、一度購入すればずっと使えます。機能は通常版より多く、より開かれていて、新しい機能は Ultra に先に入ります。</p>
-        </details>
-        <details class="faq-item">
-          <summary><h3 data-i18n="faq2Q">Ultra は何を目指していますか？</h3></summary>
-          <p data-i18n="faq2A">AI 時代の汎用ターミナルを目指します。あらゆる大規模モデルにつなぎ、ひらめきはすべてあなたから始まります。モデルごとの適合に悩まず、自分の AI 創作に集中し、どんな閃きも早く形にします。</p>
-        </details>
-        <details class="faq-item">
-          <summary><h3 data-i18n="faq3Q">Ultra には今どんな機能がありますか？</h3></summary>
-          <p data-i18n="faq3A">AI でのキャラクター作成、AI 小説、画像の理解、音声入力、AI 画像生成はすでに使えます。このあと AI 動画、AI 音楽、複数人でのチャットを加えます。</p>
-        </details>
-        <details class="faq-item">
-          <summary><h3 data-i18n="faq4Q">ユーザーデータの安全は守られますか？</h3></summary>
-          <p data-i18n="faq4A">Ultra は端末の中だけで完結する、個人の創作ツールです。設定した API キーはこの端末にだけ残ります。チャット記録もこの端末にだけ保存されます。定期的にバックアップでき、削除すると戻せません。創作データはこちらでは保存しません。</p>
-        </details>
-        <details class="faq-item">
-          <summary><h3 data-i18n="faq5Q">通常版があるのに、なぜ Ultra を出すのですか？</h3></summary>
-          <p data-i18n="faq5A">通常版は SillyTavern を使ったことのない人向けです。モデルを内蔵し、すぐに AI ロールプレイを試せますが、その分コミュニティの規則に合わせた範囲になります。Ultra は SillyTavern に慣れた人のための、深くカスタマイズできるモバイル版です。API キーとキャラクターカードは自分で定義し、生成された内容は当社のものではないので、より多くの機能を開けます。</p>
-        </details>
-        <details class="faq-item">
-          <summary><h3 data-i18n="faq6Q">持っているキャラクターカードは読み込めますか？</h3></summary>
-          <p data-i18n="faq6A">はい。PNG と JSON は主流のキャラクターカード v2、v3 に対応します。ワールドブック、正規表現、SillyTavern のプリセットも読み込め、続きから遊べます。</p>
-        </details>
-        <details class="faq-item">
-          <summary><h3 data-i18n="faq7Q">API キーは自分で用意する必要がありますか？</h3></summary>
-          <p data-i18n="faq7A">はい。Ultra にモデルの利用枠は入っていません。GPT、Claude、OpenRouter のほか、同じ LAN の Ollama や LM Studio にも接続できます。キーはあなたのスマホの安全な保存領域にだけ保存されます。</p>
-        </details>
-        <details class="faq-item">
-          <summary><h3 data-i18n="faq8Q">MiniTavern と SillyTavern は何が違いますか？</h3></summary>
-          <p data-i18n="faq8A">MiniTavern はスマホで使う SillyTavern です。キャラクターカード、ワールドブック、正規表現、プリセットをそのまま持ち込めます。パソコン版は自分で環境を用意します。MiniTavern はストアから入れられ、同じ深さのロールプレイをその手間なしで始められます。</p>
-        </details>
-      </div>
-    </section>
     </main>
 
     <footer class="footer">
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <img class="footer-logo" src="/ultra_website/app-logo.png" width="28" height="28" alt="" />
-          <div class="footer-brand-lockup">
-            <div class="footer-brand-text is-mark">
-              <span class="brand-en" data-i18n="brandName">MiniTavern</span>
-              <span data-i18n="brandSub">Ultra</span>
-            </div>
-            <p class="footer-tagline" data-i18n="footerTagline">推开门，今晚你想遇见谁？</p>
-          </div>
+      <div class="wrap">
+        <div class="footer-top">
+          <a class="brand" href="#top">
+            <img class="brand-logo" src="/ultra_website/app-logo.png" width="42" height="42" alt="" />
+            <span class="brand-wordmark">MiniTavern <strong>Ultra</strong></span>
+          </a>
+          <nav class="site-footer-links" aria-label="MiniTavern">
+            <a href="https://minitavern.github.io/ultra_privacy/" data-link="privacy" data-copy="privacy">プライバシーポリシー</a>
+            <a href="https://minitavern.github.io/ultra_guides/ja/terms" data-link="terms" data-copy="terms">利用規約</a>
+            <a href="mailto:minitavern@gmail.com" data-link="contact" data-copy="contact">お問い合わせ</a>
+            <a href="https://minitavern.github.io/ultra_guides/ja/free-cloud/" data-link="cloud" data-copy="cloud">無料クラウドモデル</a>
+            <a href="https://minitavern.github.io/ultra_guides/local/" data-link="local" data-copy="local">ローカルモデル</a>
+          </nav>
         </div>
-        <nav class="footer-links" aria-label="footer">
-          <a data-i18n="footerContact" data-link="contact" href="mailto:minitavern.support@gmail.com">联系我们</a>
-          <a
-            data-i18n="footerPrivacy"
-            data-link="privacy"
-            href="https://minitavern.github.io/ultra_privacy/"
-            rel="noopener"
-            >隐私协议</a
-          >
-          <a
-            data-i18n="footerTerms"
-            data-link="terms"
-            href="https://minitavern.github.io/ultra_guides/terms"
-            rel="noopener"
-            >服务条款</a
-          >
-          <a
-            data-i18n="footerHelp"
-            data-link="docs"
-            href="https://minitavern.github.io/ultra_guides/manual/"
-            rel="noopener"
-            >帮助中心</a
-          >
+        <nav class="footer-langs" id="languages" aria-label="言語を選択">
+          <p data-copy="languageCount">18の言語</p>
+          <div><a href="/ultra_website/en/" lang="en" hreflang="en">English</a>
+<a href="/ultra_website/ja/" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+<a href="/ultra_website/ru/" lang="ru" hreflang="ru">Русский</a>
+<a href="/ultra_website/es/" lang="es" hreflang="es">Español</a>
+<a href="/ultra_website/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+<a href="/ultra_website/ko/" lang="ko" hreflang="ko">한국어</a>
+<a href="/ultra_website/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/ultra_website/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/ultra_website/it/" lang="it" hreflang="it">Italiano</a>
+<a href="/ultra_website/nl/" lang="nl" hreflang="nl">Nederlands</a>
+<a href="/ultra_website/pl/" lang="pl" hreflang="pl">Polski</a>
+<a href="/ultra_website/tr/" lang="tr" hreflang="tr">Türkçe</a>
+<a href="/ultra_website/vi/" lang="vi" hreflang="vi">Tiếng Việt</a>
+<a href="/ultra_website/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+<a href="/ultra_website/th/" lang="th" hreflang="th">ไทย</a>
+<a href="/ultra_website/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+<a href="/ultra_website/zh-TW/" lang="zh-TW" hreflang="zh-TW">繁體中文（臺灣）</a>
+<a href="/ultra_website/zh-HK/" lang="zh-HK" hreflang="zh-HK">繁體中文（香港）</a></div>
         </nav>
-        <div class="footer-bar">
-          <nav class="footer-social" aria-label="community">
-            <a
-              data-store="ios"
-              href="https://apps.apple.com/us/app/minitavern-ultra/id6777945004"
-              target="_blank"
-              rel="noopener"
-              >App Store</a
-            >
-            <span class="footer-social-sep" aria-hidden="true">·</span>
-            <a
-              data-store="android"
-              href="https://play.google.com/store/apps/details?id=com.kongyou.tavern.app"
-              target="_blank"
-              rel="noopener"
-              >Google Play</a
-            >
-            <span class="footer-social-sep" aria-hidden="true">·</span>
-            <a
-              data-i18n="footerBlog"
-              data-link="blog"
-              href="https://blog.mini-tavern.com/zh/blog"
-              target="_blank"
-              rel="noopener"
-              >博客</a
-            >
-            <span class="footer-social-sep" aria-hidden="true">·</span>
-            <a
-              data-i18n="footerDiscord"
-              href="https://discord.gg/PyyBWnRuq4"
-              target="_blank"
-              rel="noopener"
-              >Discord</a
-            >
-          </nav>
-          <nav class="footer-langs" aria-label="Languages">
-            <a href="/ultra_website/" hreflang="zh-CN" lang="zh-CN">简体中文</a>
-            <a href="/ultra_website/zh-TW/" hreflang="zh-TW" lang="zh-TW">繁體中文</a>
-            <a href="/ultra_website/en/" hreflang="en" lang="en">English</a>
-            <a href="/ultra_website/de/" hreflang="de" lang="de">Deutsch</a>
-            <a href="/ultra_website/ja/" hreflang="ja" lang="ja">日本語</a>
-            <a href="/ultra_website/ko/" hreflang="ko" lang="ko">한국어</a>
-          </nav>
-        </div>
-        <p class="footer-copy">© 2026 MiniTavern · XINGYUNNETWORK.LTD · All rights reserved.</p>
       </div>
     </footer>
 
