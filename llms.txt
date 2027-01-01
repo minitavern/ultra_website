@@ -1,6 +1,6 @@
 # MiniTavern Ultra
 
-> MiniTavern Ultra（超迷你酒馆）是 iOS 和 Android 上的 AI 角色扮演客户端。用户接入自己的云端或本地 AI 模型，通过角色卡、文本、语音听写和图片创作故事。
+> MiniTavern Ultra（超迷你酒馆）是 iOS 和 Android 上的 AI 角色扮演客户端。用户接入自己的云端或本地 AI 模型，导入角色卡，与 2–4 个 AI 角色群聊，把对话写成小说或制作成有声剧。
 
 ## 产品与常见问题
 
@@ -12,7 +12,10 @@
 - [图片生成和回复](https://minitavern.github.io/ultra_website/#faq-images)：配置生图服务后，可以按剧情或提示词生成图片，或让角色用图片回复。
 - [数据和备份](https://minitavern.github.io/ultra_website/#faq-data)：聊天记录和 API Key 保存在设备上，使用云模型时会向配置的服务商发送请求内容。
 - [设备与语言](https://minitavern.github.io/ultra_website/#faq-devices)：App 支持 18 种界面语言，支持手机及平板和折叠屏分栏布局。
-- [内测状态](https://minitavern.github.io/ultra_website/#faq-beta)：视频生成、音乐创作和多人群聊正在内测。
+- [1.2.0 更新](https://minitavern.github.io/ultra_website/#release)：群聊支持 2–4 个 AI 角色。可从角色卡续聊，调节回复文字显示速度。
+- [小说创作](https://minitavern.github.io/ultra_website/#faq-novel)：将选定的聊天记录整理为小说，从历史版本续写或改写。
+- [视频生成](https://minitavern.github.io/ultra_guides/manual/chat)：用文字生成视频，或选择图片作为首帧。
+- [有声剧与配乐](https://minitavern.github.io/ultra_guides/manual/audio)：配置语音合成后可为旁白和角色分别配音。音效和配乐需要配置对应服务。
 
 ## 下载与支持
 
